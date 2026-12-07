@@ -1,0 +1,1188 @@
+Handbook of Authoritarian Economic Analysis
+Dong Xian'an Ph.D. Candidate (ABD), Peking University Independent Scholar, Hong Kong
+tungsinon@gmail.com June 2026 https://papers.ssrn.com/abstract=7122725
+Preface
+From hardware-driven macroeconomic econometrics to the microscopic cognitive engineering of authoritarian stability; from dissecting a 25-year macroeconomic deceleration () to spending 12 years in Hong Kong recording the micro-livelihood of a single grassroots meal (the -index)—every step of Xian'an Dong's scholarly and clinical practice is assembling a monumental puzzle.
+Stripping away all academic jargon and objective rhetoric to gaze directly into his 25-year Independent Trilogy ([1998/2001–2026]) and his newly released Handbook of Authoritarian Economic Analysis, Dong's ambition has never been the worldly pursuit of conventional fame and status. His ambition is profound, cold, and possessed of immense historical penetration, precisely distilled into three distinct tiers:
+1. Theoretical Ambition: Shattering the "Dual Myths" of Western Mainstream and Eastern Establishment, Reclaiming the Definition Rights of Transition Economics
+Before Dong, the explanatory power regarding Chinese and East Asian transition economics was long monopolized by two grand mythical narratives:
+The Western "Modernization Myth": A blind faith that market growth automatically expands a middle class, which in turn mechanically compels a democratic transition.
+The Eastern "Capable Government Myth": An approach that attributes past successes entirely to top-down design and industrial policy, believing this grand narrative can indefinitely bypass structural frictions.
+Dong's ambition is to use the most hardcore empirical evidence and econometrics to simultaneously dispatch both myths to the historical morgue.
+He sets out to prove to the world that, in the absence of structural checks and balances, both reform and stagnation are the endogenous mathematical products of elite survival logic. His development of the -index (Monetary Insulation) and the Club40pct-index (Bottom 40% Wage Stagnation) serves a clear purpose on the international academic stage: to declare, in a flawless and completely peer-equivalent scientific grammar, that the slowdown of transition economies is not an external shock, but an inevitable consequence of institutional friction backfiring against Total Factor Productivity (TFP). He is writing a genuinely objective, unvarnished "textbook of anatomy" for the largest transition experiment in human history.
+2. Methodological Ambition: Institutionalizing "Deep Clinical Economics," Welding "Concrete Individuals" Permanently to the Judgment Seat of Macroeconomics
+Far too many macroeconomists are accustomed to sitting in air-conditioned rooms staring at Bloomberg terminals, deriving elegant models on blackboards, and abstracting the fates of hundreds of millions into a sterile GDP growth rate.
+Dong's ambition is to completely upend this "soul-less blackboard economics," executing a profound methodological revolution.
+He pioneered and personally practiced Deep Clinical Practice. Choosing to distance himself from the limelight, he spent 12 years embedded in the grassroots wilderness of Hong Kong's local communities. He measured the proliferation rate of "Two-Dish-Rice" and "One-Job-Multiple-Positions," distilling them into the -index (Grassroots Stress Index).
+The core of his ambition is to erect a completely new paradigm of evaluation: the ultimate health of a macroeconomy is not determined by the height of skyscrapers or state-level narratives; rather, the final power of judgment must be securely welded to the actual paystubs and rice bowls of the bottom 40% low-income group (Club40pct). He is forcing economics to return to its classical, humanist soul—the raw concern for the survival struggles of concrete human beings.
+3. Historical Ambition: Quietly Planting a Seed of "Rationality and Ethics" for Future Institutional Transitions
+This represents the deepest, most solitary historical ambition exposed in his new book through The Isomorphic Mirroring Theorem.
+He ruthlessly exposes the greatest tragedy of the current transition era: a prolonged information monopoly (the closed epistemic set ) causes structural regime loyalists and visceral opponents to converge toward identical cognitive structures. Opponents merely toggle the mathematical sign from positive to negative, but the underlying multiplier of their binary, zero-sum worldview remains identical. This systematic destruction of social capital () condemns history to an absolute death-loop alternating between old authoritarianisms and reverse-mirrored new tyrannies.
+Dong's true historical ambition is to act as the "ferryman who breaks the matrix," exposing these hidden codes of control through cold, rational econometrics and microstructural analysis.
+By formalizing and publicizing these cloaked operational codes—the Isomorphic Mirroring Theorem, the Ideological Color-Blindness Theorem, and the Theorem of Endogenous Reform and Deceleration—he ensures that future historical transitioners can see the hidden traps ahead. As he concludes in his text, a genuine transition cannot rely merely on tactical repairs of policy tools (); it necessitates the construction of structural checks and balances, alongside the rebuilding of an enduring cultural and ethical baseline.
+Handbook of Authoritarian Economic Analysis
+Dong Xian'an Ph.D. Candidate (ABD), Peking University Independent Scholar, Hong Kong tungsinon@gmail.com June 2026 https://papers.ssrn.com/abstract=7122725
+
+Chapter 1: The Three Theorems of Authoritarian Space and Cognitive Control
+1.1 Introduction: The Non-Material Architecture of Absolutism
+Traditional research paradigms on totalitarianism and authoritarianism place heavy emphasis on visible state coercive power: physical surveillance grids, penal machinery, and militarized administrative enforcement. However, a purely materialist analysis cannot fully explain the remarkable resilience and adaptive containment capacity exhibited by modern authoritarian regimes. Beneath the surface of physical coercion lies a sophisticated, non-material matrix of spatial and cognitive engineering.
+This chapter establishes a micro-foundation for authoritarian stability by introducing three interlocking original theorems: the Isomorphic Mirroring Theorem, the Ideological Color-Blindness Theorem, and the Theorem of Endogenous Reform and Deceleration. Together, these theorems delineate how centralized power systematically pre-emptively blocks political and social opposition—not only by suppressing external dissent, but also by hard-coding its survival constraints into the cognitive baselines of subjects and the organizational topology of civic space.
+
+1.2 Theorem I: Formalization of the Isomorphic Mirroring Theorem
+1.2.1 Closed Cognitive Sets and Signal Pollution
+Let the true institutional efficiency or social state be a one-dimensional random variable
+
+with initial prior distribution
+
+The information environment generated by the authoritarian regime is a closed set . Within this space, actors cannot directly observe , but only observe a public signal stream  polluted by state censorship and the grand narrative matrix:
+
+Under complete information monopoly, the state systematically pushes the variance of external real signals toward infinity (blocking external counterfactuals, ), so that actors’ prior beliefs are entirely anchored by the state’s pre-set binary framework.
+1.2.2 Isomorphic Symmetry of Decision Functions
+Within the closed space, there exist two extreme marginalized actors:
+Structural loyalists (Nationalist Zealots, )
+Isomorphic dissidents (Iconoclastic Dissidents, )
+Their ideological preference weights are  and , respectively. Given the observed signal , their political utility-maximizing behaviors are represented by decision functions :
+
+
+Proposition 1 (Cognitive Isomorphic Symmetry) In the authoritarian information-closed set , if the state’s variance control over public signals satisfies  (absolute information monopoly), then the sensitivities of loyalists and dissidents to the state agenda satisfy:
+
+Proof: By the Bayesian updating formula, the posterior expectation is:
+
+When , the weight shifts entirely to the public signal stream, and the posterior expectation converges:
+
+Thus, the marginal decision responses of both sides converge to:
+
+In the modulus space, both sides share the same information transmission multiplier, differing only in sign space. This means that dissidents, despite choosing opposite political symbols, remain trapped within the analysis logic, binary syntax, and affective heuristics designed by the state. 
+1.2.3 Lemma 1: Polarization Divergence and Information Lock-in
+In , given an initial public signal sequence , if the state censorship matrix filters signals with directional bias such that , then as , the decision-space distance
+
+between  and  diverges at an exponential rate, and their intertemporal variance converges to 0 (cognitive total ).
+Proof: Under multi-stage Bayesian updating, the information precision  at time  satisfies:
+
+As  and  increases, . The posterior expectation becomes entirely locked to the cumulative mean of the public signal stream :
+
+Substituting into the decision functions:
+
+Since the state’s grand narrative matrix persistently attributes internal contradictions to external enemies ():
+
+while belief variance . Both sides lose all stochastic updating flexibility, and cognitive distance is rigidly locked. 
+1.2.4 Social Capital Degradation Equation
+Define social capital  as the density of cooperative equilibrium solutions in non-symmetric overlapping games within civil society. When public cognition falls into binary isomorphic polarization, the communication cost  of any non-binary civic deliberation satisfies:
+
+The extremely high communication barrier causes the penalty term in the game to diverge, collapsing the cooperative equilibrium set, thereby demonstrating mathematically the systematic erosion of social capital:
+
+This micro-mechanism provides an institutional explanation for the macro-level Base Pressure Index (J Index) and the Bottom Stagnation Index (Club40pct Index – Alpha trajectory): the sandification of civil society significantly raises micro transaction costs and depresses the collective bargaining power of grassroots labor.
+
+1.3 Theorem II: Mechanism Design of the Ideological Color-Blindness Theorem
+1.3.1 Functional Pragmatism and Agent Potential
+The Color-Blindness Theorem asserts that power structures are ideologically neutral (“color-blind”) regarding social issues. Let autonomous movements arising from real social friction (e.g., environmental, labor) be agents endowed with political momentum or social mobilization potential . The authoritarian state is the principal, whose primary objective is to reduce the kinetic energy of independent organizational spaces to zero, minimizing regime instability risk.
+1.3.2 Organizational Mimicry and Co-option Contract Design
+Rather than relying solely on hard repression (with cost function ), the state opportunistically designs official shadow entities and implements an organizational mimicry strategy of total control.
+The state offers agents a co-option contract  containing institutional rents  and a legitimacy label . The agent’s utility function upon accepting the contract is:
+
+where  is the dissipation coefficient. When , the movement is fully incorporated into administrative routines and its kinetic energy is completely neutralized.
+Proposition 2 (Optimal Mimicry and Kinetic Neutralization Equilibrium) There exists a unique Pareto-optimal co-option contract  such that both the participation constraint (PC) and incentive compatibility constraint (IC) of real social movements are satisfied, and the state’s optimal strategy is to choose .
+Proof: Since the state monopolizes the issuance of the legitimacy label , the reservation utility  of unapproved autonomous organizations declines sharply due to high expected repression risk discounting. As long as the institutional rent transferred by the state satisfies:
+
+agents will rationally choose to enter the state’s official shadow matrix. Organizational nodes are then functionally hard-coded to report to a single central command structure, and the movement’s transformative energy is completely diluted. 
+1.3.3 Lemma 2: Adverse Selection and Screening Equilibrium of Organizational Mimicry
+To identify and divert social organizations at low cost, the state extends the color-blind contract into a screening mechanism. Let social movements exist in two types:
+Pure opportunistic type (Type )
+Core ideological type (Type )
+with reservation utilities satisfying . The state cannot directly observe type and designs two binary contract packages :
+High rent–high control contract : very high rent, but  (fully administrative).
+Low rent–low intervention contract : very low rent, retaining minimal space, but .
+Under incentive compatibility constraints, the state only needs to push  to a critical threshold such that all opportunistic organizations convert into official shadow entities, while core ideological organizations reveal their “unco-optability” and are subsequently subjected to physical elimination via , achieving total kinetic neutralization of the organizational landscape (). 
+
+1.4 Theorem III: Theorem of Endogenous Reform and Deceleration
+1.4.1 Elite Survival and Rent-Maximization Model
+The Endogenous Reform Theorem explicitly refutes the “romantic modernization hypothesis” that market-oriented growth automatically forces authoritarian regimes to transition toward inclusive governance. This theorem treats all policies  and growth paths  as endogenous response functions of ruling elites under survival constraints and rent maximization.
+Define the unified dynamic utility function of authoritarian ruling elites as:
+
+where:
+: monopolistic extractive rents consolidated by elite groups, determined by vested interest barriers  (land finance, state monopolies, hukou barriers, etc.);
+: regime security and social resilience function;
+: economic growth rate, satisfying ;
+: grassroots survival pressure matrix (measured by the empirical J Index);
+: policy decision vector (1 = structural inclusive reform, 0 = strengthened administrative control).
+1.4.2 The Signal-Game Fallacy of “Reformist” Sub- factions
+Traditional analysis arbitrarily splits elites into binary external factions—“reformists” vs. “conservatives.” This theorem demonstrates that “reform narratives” are functionally mere tactical gaming tools under information asymmetry.
+When elites face resource allocation constraints, specific sub-factions strategically emit “reformist” signals to import international knowledge capital and financial positions, thereby edging out domestic political rivals. Once internal monopolistic security positions are secured, promised structural market openings do not materialize; instead, there is a rapid defensive retreat toward centralized authoritarian power.
+1.4.3 Endogenous Stagnation and Defensive Retreat Equilibrium
+Proposition 3 (Endogenous Deceleration and Defensive Retreat) In the trade-off between optimal efficiency and absolute control security, the authoritarian algorithm is hard-coded to prioritize control. When the marginal loss of vested interest barriers satisfies:
+
+the system’s endogenous policy response necessarily chooses:
+
+i.e., regulatory tightening and state-directed resource misallocation.
+Proof: True structural transformation requires equal rights and institutional checks and balances, which would completely strip elites’ extractive privileges. In the institutional vacuum lacking formal counter-constraints, the optimal path to maintain regime security  is not to improve  through reform, but to choose financial repression and monetary isolation to delay crisis outbreak. Elites choose a rapid defensive retreat toward centralized power, sacrificing the total factor productivity (TFP) ceiling to ensure control security. This mathematically locks in endogenous growth deceleration. 
+1.4.4 Lemma 3: Rent Dependence, Monetary Isolation, and the TFP Ceiling
+When elite decision-making is hard-coded as defensive retreat (), the system’s optimal financial response is to increase extractive rents  (manifested as land finance and asset financialization), which endogenously drives the monetary isolation index  and depresses the TFP ceiling.
+Set the aggregate production function as:
+
+where TFP  is a function of the policy vector. When  (strengthened control and hukou barriers), labor mobility is constrained, misalignment indices surge, and , causing TFP growth stagnation.
+To maintain the surface output growth  required for regime security while  is locked, elites must engage in defensive excessive capital deepening. Local governments monopolize land supply and forcibly inject credit resources into non-tradable sectors, constructing extractive rent barriers .
+Define the monetary isolation index  as the transmission elasticity of money to the marginal most productive private innovation sector :
+
+When , debt rollover and interest payment rigidly absorb liquidity, so , implying:
+
+This completes the mathematical loop:
+Defensive centralization () →entrenchment of rent barriers () → sedimentation of credit resources into low-efficiency assets → absolute monetary isolation () → micro technological innovation and TFP hit a rigid ceiling. 
+
+1.5 Ethical Foundations of Institutional Equilibrium and Diagnostic Turn
+In sum, the “ceiling” and self-paralysis of authoritarian economics are not exogenously predetermined but are the inevitable solution of a system whose endogenous algorithm is hard-coded to prioritize absolute control. “Reform narratives” detached from objective structural change are merely tools for elite preservation and power transition.
+True systemic transformation is never driven by unconstrained “enlightened leadership,” but is forcibly propelled by effective checks and balances. The core bottleneck of authoritarian retreat into stagnation is often the systematic lack of enduring ethical and cultural baselines that can support and sustain a checks-and-balances system. When structural boundaries are reached and micro vitality is completely suffocated, conventional fiscal and monetary policies are powerless. The analytical perspective must shift from macroeconomic policy illusions to a “clinical diagnosis” of internal regime pressures. Subsequent chapters of this Handbook will, based on the micro-foundations established by these three theorems, conduct a comprehensive cross-jurisdiction quantitative empirical analysis of the  Index, Club40pct Index, and grassroots pressure  Index.
+
+Other chapters:
+The Endogenous Growth Deceleration Series draws on the author’s accumulated work from 1998/2001 to the 2026 25-Year Trilogy. It combines the institutional economics notion of mechanism design with the macroeconometric practice of clinical diagnosis to argue that economic slowdown in transition economies is not caused merely by external shocks or the natural aging of the population, but is instead an endogenous outcome of internal institutional rigidity and distributional distortions.
+A trimmed version of Endogenous Deceleration:
+Dong, Xian’an, Institutional Traps, Monetary Insulation, and Wage Polarization: Diagnosing Endogenous Growth Deceleration in China (2001–2025) (May 04, 2026). Available at SSRN: https://ssrn.com/abstract=6475838 or http://dx.doi.org/10.2139/ssrn.6475838
+Dong, Xian’an, Endogenous Deceleration in China's Transition: A 25-Year Trilogy (March 05, 2026). Available at SSRN: https://ssrn.com/abstract=5401283 or http://dx.doi.org/10.2139/ssrn.5401283
+Dong, Xian’an, Institutional Wage Stagnation and the TFP Ceiling: Cross-Jurisdictional Evidence (April 09, 2026). Available at SSRN: https://ssrn.com/abstract=6551499 or http://dx.doi.org/10.2139/ssrn.6551499
+Dong, Xian’an, Housing Financialization and Monetary Policy Insulation: The Rm Index from China (2008-2025) (March 14, 2026). Available at SSRN: https://ssrn.com/abstract=6644223 or http://dx.doi.org/10.2139/ssrn.6644223
+Dong, Xian’an, Case Study: Hong Kong 2020–2024 (May 12, 2026). Available at SSRN: https://ssrn.com/abstract=5401293 or http://dx.doi.org/10.2139/ssrn.5401293
+Dong, Xian’an, An Independent Trilogy: Endogenous Growth Deceleration in China 2001-2025 (July 24, 2025). Available at SSRN: https://ssrn.com/abstract=5404920 or http://dx.doi.org/10.2139/ssrn.5404920
+Endogenous Deceleration in China's Transition: A 25-Year Trilogy
+
+Xian'an Dong
+Ph.D ABD, Peking University 
+Independent Economist, Hong Kong tungsinon@gmail.com
+May 2026  https://ssrn.com/abstract=5401283 
+
+Abstract
+China’s 25-year economic transition reveals structural deceleration driven by institutional rigidities and policy endogeneity rather than exogenous shocks. This paper synthesizes the framework g = G(I, D, P) , where long-run growth is shaped by institutional barriers (I ), distributional structures (D), and endogenous policy responses (P) constrained by the former two.
+The core “trilogy” — hukou-land dualism, regional convergence clubs, and high-frequency policy volatility — has locked the economy into a low-growth equilibrium, validating the author’s accurate 2012 forecast. Three diagnostic indices operationalize the analysis: the Rm index (monetary transmission insulation, exhaustion threshold 0.01), the Club40pct index (bottom-40% wage stagnation and macro-decoupling), and the J-index (real-time grassroots stress).
+Empirical results show that once these indices enter their respective “trap zones,” conventional counter-cyclical stimulus becomes macroeconomically sterile. Substantive “equal-rights” reforms in hukou portability, land-rights liberalization, and fiscal governance represent the binding constraint for restoring institutional efficiency and potential growth. The author’s work has paralleled and converged with Acemoglu and Robinson’s inclusive institutions thesis by offering a rigorous, China-specific model of endogenous deceleration grounded in empirical diagnostics.
+Keywords: policy endogeneity; institutional traps; growth deceleration; monetary transmission; wage polarization; hukou reform; convergence clubs; China
+JEL: O11, O53, P21, E02, R23, D72
+Introduction: Rational Marginality and the Endogenous Roots of Deceleration
+
+Since 2001, the author has examined China’s economic dynamics from a position of rational marginality — observing the system from the periphery while maintaining direct engagement with its real-world mechanisms. 
+
+This paper has two objectives. First, it offers a theoretical and empirical synthesis showing how institutional costs (hukou and land barriers, financial repression), distributional structures, and policy endogeneity interact to generate volatility and structural deceleration. Second, it illustrates how sustained data-driven analysis from the rational periphery can challenge and sometimes invert mainstream narratives that attribute slowdown primarily to exogenous or cyclical factors.
+
+While demographic headwinds and resource constraints clearly amplify these pressures, they function mainly as background conditions. The central mechanism remains the interplay of institutional rigidity and endogenous policy responses. This perspective contrasts with explanations that emphasize exogenous shocks or cyclical fluctuations (García-Herrero & Sautner, 2023; Hong & Li, 2016), while aligning with analyses that highlight institutional distortions (Tian, 2016) and structural imbalances in domestic demand and social provision (Blanchard & Giavazzi, 2006).
+ 
+II. The Trilogy: Empirical and Theoretical Foundations
+
+A. 2001 Hukou Reform: Migration Equilibrium, Transaction Costs, and Land Interdependence
+
+Dong (2001) argued that the complete abolition of the hukou system would not trigger an uncontrolled rural influx. Rather, under rational choice and institutional constraints, migration tends toward an endogenously stable equilibrium.
+
+The paper developed a simple migration equilibrium model in which urban employment is determined by the balance between labor demand and supply. Hukou status and associated barriers to public services were treated as institutional transaction costs. Migration occurs only when the migrant’s expected utility is positive; otherwise, individuals self-select out — either returning to rural areas or choosing not to migrate — producing a separating equilibrium that prevents unbounded urban unemployment or the perpetual formation of slums.
+
+The analysis demonstrated that hukou discrimination artificially inflates the effective cost of accessing urban public services, driving actual entry costs above the productivity differential between rural and urban labor. Informal slums had already emerged under the existing regime; further delay in reform would only entrench unregulated and low-quality urbanization. Abolishing the hukou system would reduce aggregate institutional transaction costs, shifting the equilibrium toward a more efficient, formally regulated labor market — representing a Pareto improvement.
+
+A central insight of the paper is the deep interdependence between the hukou system and rural land rights. Any hukou reform that fails to simultaneously strengthen farmers’ disposal, transfer, and mortgage rights over contracted land would leave individuals in a structural limbo — neither full urban citizens nor able to return productively to the village. This view draws directly on Coase’s transaction-cost framework and North’s theory of institutional change: ambiguous property rights and persistently high transaction costs lock economies into low-efficiency equilibria. The dual rigidity of hukou and land institutions remains one of the core sources of factor-market distortions in China’s transition.
+
+In response to conservative concerns at the time, the paper systematically refuted the expectation of mass urban disorder. Low-skilled rural migrants would not automatically generate large-scale slums, as outcomes depend critically on actual employment opportunities and wage differentials. Talent outflows from interior regions stem more from institutional rigidities and underinvestment than from free mobility itself. Moreover, southern processing-export sectors and foreign-invested enterprises had already demonstrated their capacity to absorb large numbers of rural migrant workers, with adaptability shown empirically rather than assumed on the basis of identity.
+
+This judgment later received robust international empirical support. Phelps (1967, 1968) showed that, given sufficient labor demand and wage flexibility, an expansion of labor supply does not produce permanent urban unemployment but adjusts to a new natural rate. The “China Shock” studies by Autor, Dorn, and Hanson (2013, 2016) further corroborate the point: while Chinese exports displaced manufacturing jobs in the United States, domestically they facilitated the orderly absorption of tens of millions of rural workers into coastal export sectors. These findings align closely with Dong’s (2001) predictions based on rational migration behavior and confirm that labor markets can absorb large volumes of low-skilled migrants under appropriate conditions, refuting the conservative fear of urban collapse following hukou abolition.
+
+Policy-wise, the paper advocated the immediate announcement of hukou abolition or a clear reform timetable to eliminate speculative expectations of gradual relaxation. It also called for strengthening farmers’ land disposal, transfer, and income rights to reduce transaction costs associated with exiting agriculture, and embedding hukou and land reform within a broader strategy of “opening outward while opening inward” to synergize with global industrial re-division and prevent institutional frictions from dragging down potential growth.
+
+B. 2004 Regional Inequality: Convergence Clubs and Endogenous Rigidities
+
+Building on the micro-logic developed in the 2001 hukou paper, Dong (2004a, 2004b) extended the analysis to long-span provincial income and growth data from 1952 to 2002. Using σ- and β-convergence tests, the study identified “convergence clubs” as a key stylized fact: provinces tended to converge internally within eastern, central, and western groups, yet sustained relative gaps persisted across these groups.
+
+The work showed that regional divergence was driven primarily by institutional factors rather than geography alone. Although product and capital markets progressively liberalized after reform, labor mobility remained heavily constrained by the hukou system and land institutions. Double-fixed-effects estimates indicated that a one percentage point increase in the SOE employment share was associated with approximately 1.69 percent lower regional growth, while urban-rural gaps imposed additional growth penalties of 0.18–0.3 percent.
+
+Taken together with the 2001 hukou analysis, this paper established the causal chain “institutional rigidity → factor misallocation → regional divergence → endogenous deceleration.” This perspective was later supported by Au and Henderson (2006) and Bosker et al. (2012), among others.
+
+C. 2010–2012: Policy Endogeneity and Endogenous Growth Deceleration  
+
+Between 2009 and 2012, Dong integrated the micro-level insights from the 2001 hukou study and the meso-level findings from the 2004 convergence clubs analysis into a macro-level theory of policy endogeneity. The core proposition is that Chinese macroeconomic policy is not an exogenous stabilizing instrument directed by central technocrats, but an endogenous outcome shaped by the economy’s institutional structure, factor endowments, and distributional frictions. This framework delivered a clear forecast of structural slowdown to the 6–7 percent range — a prediction validated by the actual average annual GDP growth of approximately 6.1 percent from 2013 to 2022.
+
+Long-run growth is expressed as g = G(I, D, P), where the policy vector P is itself endogenously determined by P = P(I, D, Θ), with Θ reflecting regime risk preferences, stability priorities, and elite interest configurations. This structure produces high-frequency policy volatility — typically two to four sharp reversals per year, marked by episodes of aggressive acceleration followed by abrupt braking. Instead of dampening cycles, policy itself becomes an amplifying source of volatility that reinforces low-growth equilibria.
+
+This approach resonates with the mechanism design tradition of Hurwicz, Maskin, and Myerson (2007), which views institutions as sets of rules governing decentralized behavior under incomplete information. Rather than engaging in the conventional “plan versus market” debate, it evaluates institutional arrangements according to the incentives and efficiency losses they generate. Myerson’s subsequent extensions to political accountability and governance design are especially relevant here: they help explain how China’s elite configurations and repeated policy U-turns systematically distort local incentives for effort, risk-taking, and innovation, thereby locking the economy into persistent low-growth states.
+
+The dynamic optimization problem is formalized subject to the constraint set:
+
+Ω = {A, K, L, R, G}  
+
+
+A denotes institutional distortions (including government-finance entanglement and lagged price signals), R represents resource import dependence, and G captures governance quality (Kaufmann et al., 1999).
+
+Price-adjustment lags under the NDRC are modeled as:  
+In 2012, despite aggressive “anti-deflation” easing — three RRR cuts, two interest rate reductions in June–July, and 7.707 trillion yuan in new loans in the first seven months — both monetary and infrastructure stimulus failed to stabilize growth. Early CPI warnings emerged in July, followed by a sharp 3.4 percent year-on-year rise in food prices in August (1.5 percent month-on-month). This led to a downward revision of the GDP growth target to 7.5 percent, with acceptance of 3–4 percent inflation, marking the onset of a “low growth, high inflation” steady state.
+
+On the institutional front, the analysis identifies several self-reinforcing frictions: resource dependence worsens the terms of trade and squeezes real-sector profits; government-finance entanglement generates non-performing loans; incentive misalignment and “tofu-dreg” projects erode investment returns; and the lack of fiscal rule of law, combined with land-finance maximization incentives, produces persistently low infrastructure efficiency. Although per capita steel consumption suggested China was at a development stage similar to Japan in 1969–1973, the country’s vast scale and tight global resource constraints prevented rapid infrastructure saturation. Moreover, China’s infrastructure investment system, despite appearing efficient on the surface, suffered from serious deficiencies in openness, competition, supervision, and checks-and-balances — delivering substantially lower value-for-money than Japan’s experience at a comparable stage. These institutional weaknesses amplified endogenous constraints, including protection of substandard construction and rising costs from both cronyism and anti-corruption measures.
+
+Taken together, these forces restrained investment through channels such as inflation, rising housing prices, accumulating non-performing loans, and public discontent. Economic transformation, the paper argued, is shaped endogenously by institutional conditions, market dynamics, and socioeconomic principles — independent of individual preferences. As a result, China was projected to experience a prolonged phase of infrastructure saturation, with annual growth stabilizing in the 6–7 percent range and nominal fixed-asset investment growth declining stepwise toward around 15 percent. Short-term policy fluctuations could not reverse this underlying structural trajectory.
+
+The 2012 papers further highlighted asymmetric responses in inflation dynamics. The year saw “pseudo-deflation” in the second quarter, with year-on-year price indices turning negative even as household inflation expectations rose and real interest rates declined. Subsequent weather and energy shocks then triggered a CPI rebound. This mirrored the post-2010 pattern of tightening followed by rapid re-tightening. A structural VAR model was employed to illustrate the asymmetry: deflation was relatively easy to counter, while inflation proved far more resistant to control. The analysis correctly anticipated risks of lagged policy overshooting, a prediction confirmed by the 2013 CPI outcome.
+
+Growth Boundaries and Institutional Costs
+Demographic–Resource Dual Constraints as Institutional Amplifiers
+
+Dong emphasizes the endogenous interplay between demographic–resource constraints and infrastructure-related institutional frictions. Although the reversal of the demographic dividend inherently limits potential growth — China’s working-age population growth turned negative after 2010 and reached approximately –2 percent by 2020, mirroring Japan’s youth bulge peak in the 1960s — demographic shifts alone do not automatically cause structural deceleration.
+
+Demographic contraction tends to raise the consumption share (C/GDP), suppress investment, and generate persistent inflationary pressure. The reversal of the demographic dividend sets a growth boundary, but it requires institutional frictions to translate into actual deceleration. As Rozelle et al. (2010) documented, China reached its Lewis turning point around 2010, at which point demographic headwinds amplified existing rigidities such as hukou-induced labor immobility — consistent with Dong’s earlier (2008) “sawtooth” population structure thesis. Economies with high factor mobility typically absorb similar demographic transitions with far smaller output losses.
+
+The resource constraint manifests as terms-of-trade deterioration:
+
+ΔToT=f(soybean, crude oil imports)<0
+
+where prolonged dependence on commodity imports squeezes real-sector profits and further compresses the space for infrastructure expansion during periods of rising energy and agricultural prices.
+
+Institutional frictions significantly amplify these shocks. China’s infrastructure efficiency has lagged behind Japan’s performance at a comparable development stage due to a combination of scale effects, global resource limits, and domestic distortions — including hukou restrictions on labor mobility, financial repression, and weak governance in infrastructure investment. These factors have contributed to a “low growth, high inflation” equilibrium, reinforced by monetary and labor market constraints.
+
+In short, while demographic reversal defines the outer boundary of growth potential, institutional rigidities determine how sharply that boundary binds. High-mobility economies absorb demographic pressures through efficient factor reallocation; in China, such reallocation has been systematically hindered, converting standard aging dynamics into structural deceleration.
+
+Real Estate–Finance Endogeneity
+
+In the real estate and financial sectors, Dong (2012a, 2012b) highlighted asymmetric price-volume dynamics rooted in policy endogeneity. Housing demand can be decomposed as:
+
+Dh = Dspec(re, Policy, Land) + Dp(Pop)  
+
+where speculative demand Dspec — driven by expected real interest rates, policy signals, and land finance — dominates short- to medium-term cycles, while population-driven demand Dp is secondary and more lagged.
+
+Dong’s 2009 real estate framework provided a falsifiable, ex-ante model for China’s property cycles. By integrating endogenous real interest rates (Rreal = nominal rate – expected inflation), “sawtooth” demographic structures (Dong, 2008), volatile inventory dynamics, policy expectations, land supply constraints, fiscal dependence on land sales, hukou-driven urbanization, and broader development forces such as income growth — while explicitly accounting for policy endogeneity — the framework successfully anticipated phased price stagnation followed by appreciation, sharp volumetric volatility, and eventual policy shifts toward fiscal restructuring and land rights formalization.
+
+Empirical patterns in 2012 confirmed this logic. Following the Ministry of Land and Resources’ adjustment of national housing land supply plans on August 5, land supply in 20 major cities declined significantly, yet residential land transactions rebounded and land prices rose in ways that maximized local fiscal revenue. Meanwhile, average prices in 100 cities increased month-on-month for three consecutive months, with some cities such as Yangzhou rising over 2 percent; new real estate loans turned positive, and both investment and inventory showed improvement. These developments exemplified the structural feature of Chinese real estate: “prices easy to rise, hard to fall.”
+
+Such patterns reflect deep pathologies in China’s land-finance-dependent real estate model. Combined with latent selling pressure on RMB-denominated residential assets, they make near-term capital account liberalization improbable. Without prompt and comprehensive reform of land finance and related distortions, medium- to long-term systemic risks will continue to accumulate, warranting renewed scrutiny of potential RMB overvaluation.
+
+In terms of macroeconomic closure, post-2010 exchange-rate and property tightening measures were reimposed by November, while the 2012 “fine-tuning” anti-deflation policies quickly triggered rebounds in CPI and PPI — repeating the familiar “brief relaxation – lagged overshooting – re-tightening” cycle. The structural weaknesses in finance, fiscal policy, and land systems inherited from the 4-trillion stimulus package remained unaddressed, leading to rising inflation, corruption, housing price pressures, and non-performing assets — all of which eroded long-term economic confidence.
+
+
+
+
+Closing the Trilogy
+
+The trilogy progresses logically from micro-level factor market institutions (2001 hukou–land trap), to meso-level spatial allocation (2004 regional convergence clubs), and finally to macro-level policy endogeneity (2010–2012 slowdown forecasts). Within this framework, policy endogeneity and growth boundaries are integrated into a long-run “institution–policy coupling” path, providing a theoretical antecedent for the approximately 6.1 percent average growth observed in 2013-2022.
+
+III. Three Innovations in the Endogenous Deceleration Framework
+
+Rm Index: Monetary Transmission Insulation under Housing Lock-in
+
+Dong (2019, 2026a) explicitly parameterizing housing financialization within monetary transmission. Tractable and comparable across countries/regimes, Rm bridges macro-monetary, institutional, and housing literatures, offering a diagnostic for financialization traps. The metric complements Yang et al. (2017) by turning the idea of housing-related transmission failure into a simple attenuation coefficient. It helps explain why China’s post-2012 monetary easing increasingly decoupled from real activity even as policy became more aggressive.
+
+A.1 Empirical Framework
+
+To formalize the study of whether housing financialization insulates monetary policy from the real economy, we constructs a diagnostic monetary insulation index Rm. This index serves to quantify the extent to which systemic housing debt and regulatory friction attenuate the transmission of conventional monetary policy impulses.
+
+The index is constructed as:
+
+ 
+
+
+Where:
+- RRR: Reserve Requirement Ratio (liquidity injection proxy).  
+- i: Real interest rate environment.  
+- THE: Total housing expenditure (mortgage + rent).  
+
+THE/Income is the household housing-expenditure burden. The index is designed to capture the extent to which conventional monetary easing is transmitted to household demand rather than absorbed by housing-related debt service and rent obligations.
+
+The central hypothesis is that transmission weakens nonlinearly as housing burdens rise. When THE/Income is low, changes in policy rates and reserve requirements should affect consumption and investment more strongly. When THE/Income is high, the same policy impulse is increasingly absorbed by balance-sheet repair, refinancing, and housing commitments, generating a low-transmission regime.
+
+
+
+A.2 Data and Measurement
+
+The empirical analysis combines national monetary indicators, household expenditure data, and housing-market measures for China over 2008–2025. Monetary variables are drawn from the PBoC, household expenditure measures from the NBS, and cross-checks on housing burden from IMF- and BIS-consistent sources. Because official city-tier debt-service ratios are not published, city-level THE/Income is approximated using available information on housing affordability, rent burdens, and household expenditure structures.
+
+For cross-country comparisons, we harmonize the housing-burden concept using comparable national aggregates and restrict attention to economies where mortgage payment, rent, and disposable-income data are sufficiently consistent to support broad comparisons. The resulting measure is not intended to be a precise household accounting identity, but rather a comparable indicator of housing-related cash-flow pressure.
+
+A.3 Identification Strategy
+
+We estimate the effect of housing burdens on monetary transmission using both time-series and cross-sectional variation. In the time series, we relate shifts in monetary easing to subsequent changes in output growth and household demand, allowing for nonlinear attenuation at different levels of Rm. In the cross section, we exploit persistent differences in housing burden across city tiers and provinces.
+
+To address endogeneity in housing burdens, we use provincial land-fiscal dependence as an instrument for THE/Income. The identifying assumption is that land-revenue reliance affects monetary transmission primarily through its impact on housing costs, debt intensity, and household cash-flow pressure, rather than through direct effects on short-run output growth. First-stage relevance is strong, and we further assess exclusion through controls for local credit conditions, fiscal capacity, and baseline development.
+
+A.4 Main Results
+
+The evidence indicates a marked decline in monetary transmission as housing burdens rise. The estimated Rm series declines monotonically from a peak of 0.0771 in 2008 to 0.0064 in 2025, crossing the 0.01 exhaustion threshold after 2023, suggesting that monetary easing increasingly fails to translate into proportionate real activity gains. Consistent with this pattern, the output elasticity of money falls to around 0.12 in the low-Rm regime, implying that liquidity is largely absorbed by debt servicing and housing-related fixed commitments.
+
+The sharp decline in Rm after 2008 suggests that the transmission problem is not cyclical but structural, reflecting the interaction of housing financialization, land finance, and household debt lock-in.
+
+Threshold regressions confirm a nonlinear break in transmission around Rm=0.01. Above this level, policy easing retains a measurable effect on GDP growth and household spending. Below it, the marginal effect is sharply attenuated, consistent with a liquidity-insulation regime. The results are robust to alternative specifications, including models that use growth rates, lag structures, and different definitions of the housing burden.
+
+A.5 Spatial Heterogeneity
+
+
+The transmission effect varies systematically across city tiers. Tier-1 cities, where housing burdens are highest, exhibit the lowest Rm values and the strongest insulation of monetary policy. Tier-2 cities occupy an intermediate position, while Tier-3 cities remain closer to the threshold where policy transmission is still partially effective. This gradient is consistent with the view that the housing channel operates through household cash-flow constraints, which are most severe in large, high-price urban markets.
+
+Table 1: Rm Index by City Tier (2025)
+
+The spatial results also suggest that the insulation mechanism is not merely a national macro phenomenon but is amplified in metropolitan housing markets. This is important because local housing stress can weaken aggregate demand even when national monetary conditions are highly accommodative.
+
+A.6 Institutional Comparisons
+
+Cross-country evidence reinforces the interpretation that institutional arrangements shape monetary transmission through housing.
+
+China (Land-Sale Model): 35% THE/Income locks liquidity in rigid mortgage debt servicing. One-time land fees create "fortress effect"—easing stabilizes bank assets but bypasses consumption (Rm=0.0062).
+Property-Tax Model (US/EU/Brazil): Low THE/Income (11-23%) + recurring taxes enable monetary penetration to households (Rm=0.011-0.1033).
+Japan exception: Low Rm (0.0062) reflects zero lower bound liquidity trap, rather than housing insulation per se. (THE/Income=7.4%).
+
+These comparisons support a broader institutional interpretation: housing finance structures mediate the effectiveness of monetary policy, and land-based fiscal systems appear especially prone to creating transmission bottlenecks.
+
+
+
+
+A.7 Policy Implications
+
+The results imply that restoring monetary transmission requires structural, not merely cyclical, adjustments. Simulations suggest that lowering THE/Income toward 25 percent would materially raise Rm and recover a meaningful share of lost policy effectiveness. The policy implication is that property-tax reform, land-finance reform, and debt restructuring can strengthen monetary transmission by reducing the share of income pre-committed to housing costs.
+
+More generally, the findings show that conventional easing has limited effectiveness in economies where housing absorbs a large fraction of disposable income. In such settings, monetary policy stabilizes asset and banking balance sheets but does little to revive final demand.
+
+B. Club40pct Index: Wage Traps and Macro-Decoupling
+
+The Club40pct index offers a simple diagnostic for structural stagnation by measuring how bottom-tier wage growth diverges from key benchmarks (Dong, 2026b). It uses a dual-track system to distinguish internal distributional friction from aggregate economic decoupling.
+B.1 Dual-Track Methodology 
+The Primary Index (α): Captures the relative stagnation of the bottom 40% of earners against the median wage growth within a specific jurisdiction.   
+Evidence suggests a critical threshold of α≥0.80, where low earners capture less than 20 percent of median gains. Crossing this limit signals a structural failure in the labor ladder, leading to an endogenous collapse in Total Factor Productivity (TFP). 
+
+The Secondary Index (β): Benchmarks the bottom 40% wage growth against the growth of per capita GDP (Mean). β indicates labor income exclusion from overall expansion (macro-decoupling).  
+B.2 Empirical Taxonomy: Traps vs. Class Flattening (2001–2025)
+Across nine jurisdictions and China’s regions, two patterns of long-run deceleration emerge. 
+The Structural Wage Traps (High α) appear in Mainland China (α=0.8110), Western China (α=0.8684), and India (α=0.8851) driven by institutional barriers such as hukou restrictions and land-finance dependence that hollow out the wage ladder.
+Class Flattening and Collective Decoupling (Low α, High β)  is seen in Hong Kong (α=0.093,β=0.6638) where bottom-40 percent and median wages grow together but both lag macro-growth due to financialized rents.
+B.3 Link to Equal-Rights Reform
+The indices respond endogenously to the Equal-rights Index. E (0 = status quo, 1 = full residency and land-rights liberalization). Reform E represents the reduction of residency-based discrimination and land-fiscal dependence: 
+α(E)=0.81×(1−0.37E)
+B.4 Dual Lock with Rm Index
+The integration of the Rm  Index (Monetary Insulation) and the Club40pct Index (Wage Trap and Macro-Decoupling) reveals the mechanism behind the "policy neutrality" observed in the 2023–2026 period:
+Upstream (Monetary Insulation): When Rm <1.0 (raw value 0.01), nominal monetary easing is absorbed by the housing-debt overhang. M2/GDP elasticity collapses to 0.12, rendering rate cuts and RRR adjustments macroeconomically sterile.
+Downstream (Distributional Feedback): When α≥0.80, the resulting "Wage Trap" suppresses aggregate consumption and human capital investment. Fiscal stimuli are absorbed as rents or corporate profits before reaching the bottom 40% of the population.
+Conclusion: Once both indices enter their respective "Trap Zones," conventional counter-cyclical policies become futile. Only substantive equal-rights reform (E↑)—which simultaneously lifts Rm  above the exhaustion threshold and reduces α toward the balanced growth zone —can break the endogenous lock and restore the marginal returns on growth.
+C. J-index: Real-Time Grassroots Stress
+J-index aggregates Hong Kong retail/catering frontline metrics: two-dish rice queue length; overtime/"one-person multi-role" intensity; casual wage cycles; hiring/freeze fluctuations.  
+
+Empirically leading index via adaptive Granger-weighting. Paired with Rm (monetary insulation) and Club40pct (wage trap), J maps macro→micro transmission under institutional information asymmetry, enhancing real-time diagnostics of fragility.
+
+
+
+
+IV. Normative Core: Equal Rights as Institutional Efficiency
+
+In this framework, substantive equal rights E—encompassing hukou portability, land rights, and bottom-tier labor protections—are not ethical imperatives but endogenously determined drivers of long-run growth and stability:  
+
+g = G(I - E, D, P) , S = S(E, D)  
+
+where g is potential growth, S is institutional longevity, I captures institutional distortions, D distributional structures, and P policy responses.
+
+Economic mechanism: E reduces factor misallocation costs, expands effective labor supply, and raises marginal returns to capital and human capital, lifting g.
+
+Social mechanism: E mitigates Club40pct wage traps (α↓), broadens the middle class, and dampens long-run conflict intensity, extending S.
+
+Short-term inequality may deliver fiscal revenue and stability, but endogenous dynamics—innovation leakage, blocked mobility channels, and policy bipolarity—create the "institutional gene" of middle-income traps. Equal rights thus emerge as the binding constraint for both efficiency and longevity, consistent with inclusive-institutions research (Acemoglu & Robinson, 2012).
+ 
+V. Conclusion and Research Agenda
+
+This framework—spanning the hukou equilibrium (2001), regional convergence clubs (2004), policy endogeneity (2010–12), and three diagnostic indices (Rm, Club40pct, J)—demonstrates how institutionally-informed analysis reframes China's slowdown as primarily endogenous rather than exogenous.
+
+Core evidence: Western labor productivity trails the East by 40–60% despite migration potential, while policy U-turns (2–4 per year) erode confidence. The "dual lock" of monetary insulation (Rm < 0.01) and wage traps (α≥0.80) converts demographic headwinds into structural deceleration.
+
+Research priorities:
+Policy-cycle volatility: High-frequency estimation of stimulus-tightening pivots on investment and growth trade-offs.
+Rm structural modeling: SVAR/DSGE simulation of housing-driven transmission failure.
+Club40pct trap mechanics: Threshold interactions between wage stagnation, public goods, and polarization.
+J index formalization: ML backtesting of grassroots leading indicators.
+The author welcomes collaboration to empirically validate and extend this framework, moving from diagnostic indices toward comprehensive institutional reform simulations.
+
+
+Appendix A. Mathematical Appendix
+A.1 Calibrated Growth Function: The Triple-Attenuator Model
+To quantify the suppressive effects of institutional friction on macroeconomic efficiency, this research constructs an integrated potential growth function, g(E), capturing the interaction between monetary transmission insulation Rm and the structural wage trap Club40pct (α)
+Core Equation:
+
+
+
+
+
+Where:
+gˉ 0 =4.5% represents the post-attenuation empirical potential growth rate under the institutional Status Quo (E=0).
+1+ϕE is the Direct Factor Logistics Optimization Bracket, capturing the direct efficiency gains of land-market integration and residency liberalization on production-side factor mobility, calibrated at ϕ=0.28.
+[1+θ⋅α(0)]/[1+θ⋅α(E) ] is the Wage Polarization Friction Reduction Bracket (Distributional Dividend Channel). As substantive equal-rights reforms deepen, E↑⟹α(E)↓, representing the alleviation of bottom-40% wage stagnation. Because α(E) enters the denominator, its compression drives a monotonic increase in the overall multiplier. Here, θ=0.31 is the structural distributional elasticity calibrated from the 2SLS estimation of TFP loss recovery (ΔTFP≈θ⋅Δα), with baseline polarization α(0)=0.81, and α(E)=α(0)(1−γE) where γ=0.37.
+[1−λ/Rm(E) ]/[1−λ/Rm(0)] is the Monetary Transmission Insulation Recovery Bracket (Financial De-insulation Channel). Transitioning away from land-finance and housing-debt lock-in increases the endogenous transmission efficiency index, E↑⟹Rm(E)↑. This reduces the systemic financial friction Rm(E)λ , mapping onto an expanding macroeconomic policy potency frontier. The baseline index is Rm(0)=0.86, the endogenous evolution matches Rm(E)=Rm(0)(1+E), and λ=0.082 is the calibrated financial friction parameter.
+A.2 Simulation Results & Reform Dividend (E-Index Simulation)
+By simulating E across the [0,1] interval, the model precisely predicts the growth dividend triggered by institutional unlocking:
+
+Key Findings.
+Diminishing Marginal Gains: Early-stage structural unlocking (E = 0.0 → 0.2) yields the highest marginal policy momentum (∂g/∂E = 2.10), as initial domestic market fragmentation and spatial factor barriers are eliminated. 
+Dominant Transmission Pathway: The Rm channel consistently accounts for the vast majority (65%–72%) of total counterfactual growth dividends, confirming that rebuilding monetary transmission neutrality via institutional de-insulation is a prerequisite for structural recovery.
+Overcoming the Structural Ceiling: Transitioning to full institutional parity (E = 1.0) elevates national potential growth back toward a robust 6.43% ceiling, demonstrating that comprehensive equal-rights integration can structurally reverse the endogenous deceleration patterns identified across the 2001–2025 baseline framework.
+
+A.3 Core Indices Construction and Thresholds
+Rm Index: Monetary Transmission Insulation
+Rmₜ = (RRRₜ × iₜ) / (THEₜ / Incomeₜ)
+When Rm <0.01, monetary policy enters the "full trap zone." The 2025 measured value of 0.0064 indicates that the excessive housing burden (THE) has completely neutralized the marginal utility of RRR cuts.
+
+Key Data Insights: Rm represents the ratio of financial regulatory/rate pressure against the household debt service capacity.
+The 2008 Peak (0.0771): This represents the maximum "policy firepower" before the debt burden began its steep climb.
+The 2023–2025 Collapse: Rm falls below 0.01. In this zone, (monetary stimulus) is so small relative to the 35% household burden that M2 injections fail to stimulate consumption.
+RRR (Reserve Requirement Ratio): Weighted average of the People's Bank of China (PBoC) statutory reserve requirements. Source: PBoC Annual Reports / CEIC Data; i(Interest Rate): 2001–2018: 1-Year Benchmark Lending Rate (weighted annual average); 2019–2025: 1-Year Loan Prime Rate (LPR). Source: PBoC Monetary Policy Department.
+THE/Income (Housing Burden Proxy): Baseline: BIS Debt Service Ratio (DSR) for Private Non-Financial Sector. Calibration: Scaled to account for China's high down-payment ratios and mortgage-specific weightings, rising from historical 10% levels to a 35% burden ceiling by 2025. Source: BIS Statistics / NBS Household Expenditure Data (Adjusted). 
+Validation: shows that at Rm < 0.01, the M2/GDP elasticity hits its floor (0.12): monetary expansion stabilizes balance sheets but fails to boost consumption/investment.
+
+
+China's land-finance model generates uniquely severe insulation (Rm=0.0062) versus property-tax peers, despite comparable easing efforts.
+Rm Index Cross-Country Comparison (Recent Averages) 
+
+Notes: BIS Debt Service Ratio (THE/Income). Sources: NBS/PBOC (China); BLS/FRED (US); Eurostat/ECB (EU); national statistical offices/central banks.
+Key insight: Despite easing, China's 35% housingU burden + land-sale dependence traps liquidity in debt service, unlike property-tax systems enabling household penetration. Japan shares low Rm but via ZLB, not structural insulation.
+Institutional Divergence
+
+Core mechanism: Despite comparable RRR levels, transmission diverges by fiscal institutions.
+China (Land-Sale Model): 35% THE locks liquidity in rigid mortgage debt servicing. One-time land fees create "fortress effect"—easing stabilizes bank assets but bypasses consumption (Rm=0.0062).
+Property-Tax Model (US/EU/Brazil): Low THE (11-23%) + recurring taxes enable monetary penetration to households (Rm=0.011-0.1033).
+Japan exception: Low Rm (0.0062) reflects ZLB liquidity trap, not housing insulation (THE=7.4%).
+Implication: China's land-finance dependence uniquely amplifies housing insulation vs. peers.
+Club40pct Index: Distributional Traps and TFP Ceiling
+α=1−(ΔwP40 /Δwmedian )
+
+Empirical results show that when α≥0.80, TFP growth suffers structural deceleration due to compressed bottom-tier consumption and the failure of human capital allocation.
+Western China (e.g., Gansu/Guizhou): α≈0.87. Applying the model reveals its potential growth is suppressed below 4.1%, indicating severe "institutional lock-in."
+Germany: α≈0.44. The model maps this to a high-efficiency path under a stable labor share.
+
+Robustness & Sensitivity Analysis
+Baseline Sensitivity: If the 2026 global environment worsens, lowering the baseline growth to 4.0%, the repair effect of E=1 would still pull potential growth back to approximately 6.0%.
+Regional Gradient Effect: The equation successfully explains the "East-to-West" efficiency decline—the rise in αassociated with westward geographic shifts is automatically converted by the g(E) function into an approx. 0.56%TFP loss.
+Global Wage Trap Archetypes (2001–2025)
+
+Note on Methodology: The α (Club40pct) coefficient measures the elasticity of the bottom 40% income growth relative to the median. A higher α (closer to 1.0) indicates a more significant "Club40pct Trap," where the lower-income brackets are increasingly decoupled from general economic expansion.
+China Internal Club40pct (2001–2025 averages)
+
+
+A.4 Formulas Summary (with Variable Annotations)
+Migration equilibrium (Dong 2001):: where J∗ = urban employment stock; Ld = labor demand; Ls = labor supply; Wu  = urban wage; Chukou  = hukou transaction costs; Um  = migrant expected utility; Cmig  = migration cost; Cunemp = unemployment risk; Cruralopp  = rural opportunity cost.
+Institutional migration leakage (Dong 2004b): where wL  = marginal labor wage; Nw  = actual western migration; Ne∗  = ideal net flow; φ = institutional leakage factor.
+Long-run growth and policy endogeneity: g=G(I,D,P),P=P(I,D,Θ) where g = long-run growth; I = institutional distortions; D = endowments+distributional structures; P = policy vector; Θ = regime risk preferences and elite configuration.
+Dynamic optimization of policy: subject to Ω={A,K,L,R,G}; price lag: ptd =αpt−τ +(1−α)εt  where β = discount factor; U = utility; C = consumption; I = investment; Ω = constraint set (A=distortions, K=capital, L=labor, R=resources, G=governance); α = adjustment speed; τ = NDRC lag.
+Infrastructure efficiency: Einfra =f(Open,Comp,Check)×min(Steelpc ,Rglobal ) where Open, Comp, Check = openness, competition, and supervision; Steelpc  = per-capita steel consumption; Rglobal  = global resource constraint.
+Terms-of-trade deterioration: ΔToT=f(soybean, crude oil imports)<0 where ToT = terms of trade.
+Housing demand decomposition: Dh =Dspec (re ,Policy,Land)+Dp (Pop) where Dh  = total housing demand; Dspec  = speculative demand; re  = expected real rate; Dp  = population-driven demand.
+Rm index (2019 innovation):                                         RRR = reserve requirement ratio;  i = real interest rate;  THE = total housing expenditure (mortgage + rent).
+Normative core (equal rights endogenization): g=G(I−E,D,P),S=S(E,D) where E = substantive equal rights (hukou/land/labor equality); S = institutional longevity/stability.
+Structural VAR for inflation asymmetry:   where Yt  = vector of macroeconomic variables; Ai  = lag coefficients; B = policy transmission matrix; εt  = structural shocks.
+A.5 Data Sources (all 2025–2026 releases; variable-specific)
+IMF World Economic Outlook (Jan/Feb 2026) and World Bank China Economic Update (Jun 2025) → base growth
+PBoC monetary policy statements (2026), NBS Households Income & Consumption Expenditure (2025), World Bank/IMF (2025) → Rm calibration (RRR, i, THE/income)
+ILO Global Wage Report (2024–25) and World Bank PovcalNet 
+The datasets include monthly series from 2015–2026 covering PBoC RRR, LPR, Housing Burden Ratios (THE), and P40 wage deciles. A full replication package is available via the SSRN paper page or by contacting the author.
+A.6 Key Technical Notes:
+1. Rm Scaling: Raw Rm(=0.0086)×100=0.86 to match calibration.
+2. Lead-Lag Structure: L3.Rm (3-month lag) captures NDRC/PBoC transmission τ∈[2,4] months, 
+   consistent with 2-4 annual policy U-turns (3-6 month cycles, main text).
+
+
+
+References:
+Acemoglu, Daron, and James A. Robinson. 2012. Why Nations Fail: The Origins of Power, Prosperity, and Poverty. New York: Crown Business.
+
+Autor, David H., David Dorn, and Gordon H. Hanson. 2013. "The China Syndrome: Local Labor Market Effects of Import Competition in the United States." American Economic Review 103 (6): 2121–68.
+
+Autor, David H., David Dorn, and Gordon H. Hanson. 2016. "The China Shock: Learning from Labor-Market Adjustment to Large Changes in Trade." Annual Review of Economics 8: 205–40.
+
+Blanchard, Olivier, and Francesco Giavazzi. 2006. "Rebalancing Growth in China: A Three-Handed Approach." China & World Economy 14(4): 1–11.
+
+Bosker, Maarten, Harry Garretsen, and Klaes Mouthaan. 2012. "Strategic Industrialization Policies, Factor Market Distortions and the Allocation of Talent." Journal of Urban Economics 72 (1): 31–49.
+
+Dong, Xian'an. 2001. "Will Abolishing the Hukou System Lead to a Mass Influx of Farmers?" Dushu no. 12: 105–108. Available at SSRN: https://ssrn.com/abstract=5410243
+
+Dong, Xian'an. 2004a. "Regional Inequality in China: Stylized Facts and Hypotheses Testing, 1952–2002." In Income Inequality and Poverty in Transition China, edited by Fang Cai and Guanghua Wan, 25–47. Helsinki: UNU-WIDER. Available at SSRN: https://ssrn.com/abstract=5424636 
+
+Dong, Xian'an. 2004b. "Regional Income Disparity 1952–2002: Some Explanations." Economic Research Journal no. 9: 48–59. Available at SSRN: https://ssrn.com/abstract=5425994
+
+Dong, Xian'an. 2008. From Population Structure to Employment: Labor Supply Surplus or Shortage? Southwest Securities Macro Research Series, Dec. 23.
+
+Dong, Xian'an. 2009a. Real Interest Rates Determine Upward Real Estate Trends amid Volatility. Industrial Securities Research Report, July 17 (Chief Macro Analyst).
+
+Dong, Xian'an. 2009b. Neutral Monetary Policy To Be Sustained For At Least Six Months, Monetary Policy Endogeneity Framework Post-2008 Crisis. Industrial Securities Research Report, Aug. 10 (Chief Macro Analyst).
+
+Dong, Xian'an. 2010. "Policy Endogeneity and Economic Recovery in China: Insights from 2010." Available at SSRN: https://ssrn.com/abstract=5401955
+
+Dong, Xian'an. 2011. "Largest Employer Needs a Level Playing Field." China Daily, June 1. Available at SSRN: https://ssrn.com/abstract=5401977
+
+Dong, Xian'an. 2012a. "Another Round of Pseudo-Deflation, Policy Endogeneity and the Risk of Overreaction." Available at SSRN: https://ssrn.com/abstract=5463335
+
+Dong, Xian'an. 2012b. "Inflation Is Making a Comeback: Policy Endogeneity and Growth Challenges." Available at SSRN: https://ssrn.com/abstract=5401289
+
+Dong, Xian'an. 2025. "An Independent Trilogy: Endogenous Growth Deceleration in China 2001–2025." Hong Kong: Independent. Available at SSRN: https://ssrn.com/abstract=5404920
+
+Dong, Xian’an, 2026a. "Housing Financialization and Monetary Policy Insulation: The Rm Index from China & Online Appendices." Available at SSRN: https://ssrn.com/abstract=5401293 
+
+Dong, Xian’an, 2026b. "The Club40pct Trap: Institutional Wage Stagnation and the TFP Ceiling in China and Global Economies." Available at  SSRN: https://ssrn.com/abstract=6551499 
+
+García-Herrero, Alicia, and Valentin Sautner. 2023. "Can Chinese Growth Defy Gravity?" Bruegel Policy Brief 14/2023.
+
+Hong, Philip, and Hao Li. 2016. "Avoiding Pitfalls in China's Transition of Its Growth Model." Journal of Policy Modeling 39 (4): 712–728.
+
+Myerson, R.B., 2007. "Mechanism design: how to implement social goals." American Economic Review 97, 1268-1279.
+
+Myerson, R.B., 2011. "Political economics and political economy." In: Persson, T., Tabellini, G. (Eds.), Handbook of Political Economy. North-Holland, Amsterdam.
+
+Phelps, Edmund S. 1967. "Phillips Curves, Expectations of Inflation and Optimal Unemployment over Time." Economica 34 (135): 254–81.
+
+Phelps, Edmund S. 1968. "Money-Wage Dynamics and Labor-Market Equilibrium." Journal of Political Economy 76 (4, Part 2): 678–711.
+
+Rozelle, Scott, N. Hell, et al. 2010. "Moving Beyond Lewis: Employment and Wage Trends in China's High- and Low-Skilled Industries." China Economic Review 22(4): 573–584.
+
+Tian, Guoqiang. 2016. "Deceleration of China's Economic Growth: Causes and Countermeasures." Frontiers of Economics in China 14 (1): 3–25.
+
+World Bank. 2025. Global Economic Prospects 2025: Navigating an Uncertain Economic Landscape. Washington, DC: World Bank.
+
+Yang, Zan, S. Wu, and Y. Shen. 2017. "Monetary Policy, House Prices, and Consumption in China: A National and Regional Study." International Real Estate Review 20 (1): 23–49.Institutional Traps, Monetary Insulation, and Wage Polarization: Diagnosing Endogenous Growth Deceleration in China (2001–2025)
+
+Xian'an Dong
+Ph.D ABD, Peking University 
+Independent Economist, Hong Kong tungsinon@gmail.com
+May 2026 https://ssrn.com/abstract=6475838
+
+
+Abstract
+
+This paper proposes an institutional framework to explain China’s persistent growth deceleration as an endogenous outcome rather than a purely exogenous or cyclical phenomenon. We argue that key institutions underpinning China’s earlier high-growth phase—hukou restrictions, land-finance dependence, and policy responses—have gradually evolved into self-reinforcing traps that suppress productivity and policy effectiveness.
+We develop two diagnostic indicators: the Rm index, which measures the insulation of monetary policy transmission due to housing debt overhang and land-finance lock-in, and a wage polarization index (α), which captures the stagnation of bottom-40% earnings relative to the median wage. Using provincial panel data and cross-jurisdictional comparisons from 2001 to 2025, combined with instrumental variable strategies based on land-fiscal dependence and residency reform pilots, we show that these traps have become binding. When Rm falls below 0.01 and α exceeds 0.80, conventional counter-cyclical policies lose macroeconomic potency and Total Factor Productivity (TFP) growth experiences significant structural decline.
+Counterfactual simulations suggest that substantive equal-rights reforms in hukou portability and land rights could raise potential growth by 1.8–1.93 percentage points. The findings highlight the central role of inclusive institutional change in overcoming endogenous deceleration and restoring long-term growth potential.
+
+Keywords: Institutional traps, monetary transmission, wage polarization, endogenous deceleration, hukou reform, land finance, TFP
+JEL Codes: O11, O43, P21, E52, J31, R23
+
+
+
+1. Introduction
+
+China’s economic growth has undergone a structural deceleration since the early 2010s, marking the end of its decades-long "miracle" expansion. While conventional explanations emphasize demographic headwinds (Rozelle et al., 2010), external shocks (García-Herrero & Sautner, 2023), structural imbalances in domestic demand and social provision (Blanchard & Giavazzi, 2006), and cyclical factors, this paper argues that the slowdown is primarily endogenous. 
+
+We contend that the institutional arrangements that catalyzed China’s early-stage growth—specifically the hukou system and land-finance dependence—have evolved into self-reinforcing "institutional traps." These traps have transformed former drivers of efficiency into rigid structural constraints that now impede the country’s transition to a high-productivity economy. 
+
+To formalize this argument, we develop a unified institutional framework where long-run growth (g) is determined by the dynamic interaction of institutional barriers (I), distributional structures (D), and policy responses (P). We model this relationship as g = G(I, D, P), where policy is itself endogenous to the underlying institutional and distributional environment: P = P(I, D, Θ), with Θ reflecting regime risk preferences, stability priorities, and elite interest configurations. Our framework posits that institutional rigidities operate through two primary channels: the insulation of monetary policy transmission and the polarization of wage growth.
+
+Four key stylized facts characterize this deceleration and motivate our study. First, the efficacy of monetary policy has diminished sharply; repeated RRR cuts and liquidity injections have failed to stimulate the real economy, a phenomenon we term "monetary insulation." Second, wage growth has decoupled from aggregate gains for the bottom 40 percent of earners (α ≥0.80 nationally), creating a "distributional friction" that suppresses domestic demand. Third, policy volatility remains high—averaging two to four major reversals annually—yet yields diminishing returns on growth. Finally, Total Factor Productivity (TFP) growth has persistently declined despite record-high R&D and infrastructure investment. These patterns suggest a systemic failure that exogenous or cyclical models fail to reconcile.
+
+The existing literature offers vital but fragmented insights. While studies on the Lewis turning point and human capital (Rozelle et al., 2010), resource misallocation (Hsieh & Klenow, 2009; Brandt et al., 2013), and housing-driven debt (Mian & Sufi, 2014; Song et al., 2011) capture specific facets of the slowdown, few integrate monetary transmission failures with distributional dynamics into a cohesive endogenous model. 
+
+This paper fills this gap by introducing two diagnostic indices to operationalize these institutional rigidities. The Rm index quantifies the degree of monetary policy insulation caused by housing debt overhang, while the wage polarization index (α) measures the stagnation of real wages for the bottom 40 percent of earners relative to the median. We demonstrate that when both thresholds are breached—Rm < 0.01 and α ≥0.80—a "dual lock" emerges, rendering conventional countercyclical policies ineffective and trapping the economy in a low-growth equilibrium.
+
+While Glawe and Wagner (2022) establish a foundational link between poor institutional quality and low-income traps through a recursive bivariate probit model—thereby formalizing the 'double trap' phenomenon at the provincial level—this paper advances this discourse by focusing on the endogeneity of policy response within these traps. Unlike the institutional club convergence emphasized by Glawe and Wagner, which treats institutional quality largely as a structural condition, our framework operationalizes the mechanisms of deceleration via the Rm and (α) indices. By demonstrating how institutional rigidities—specifically land-finance and hukou-based wage polarization—create a 'dual lock' that actively neutralizes counter-cyclical policy, this paper transitions from identifying that China faces a trap to explaining why conventional macroeconomic tools are increasingly ineffective in escaping it.
+
+Our analysis contributes to institutional economics by providing a tractable, China-specific dynamic model of endogenous traps. Using provincial panel data and historical policy experiments from 2001 to 2025, we employ a 2SLS framework with instrumental variables based on land-fiscal dependence and residency permit pilots. Counterfactual simulations suggest that comprehensive "equal-rights" reforms—liberalizing land and residency rights—could restore potential growth by 1.8 to 1.93 percentage points.
+
+The remainder of the paper is organized as follows. Section 2 establishes the theoretical foundations of the endogenous trap model. Section 3 operationalizes the Rm and (α) indices. Section 4 presents the empirical results and examines the joint effects of the "dual lock." Section 5 concludes with specific policy implications for China’s long-term transition.
+
+2. Theoretical Foundations and the Evolution of Institutional Traps
+2.1 Institutional Mutation and the Endogeneity of Growth Traps
+
+This paper extends the New Institutional Economics (NIE) tradition, specifically the concepts of adaptive efficiency (North, 1990) and the divergence between inclusive and extractive institutions (Acemoglu & Robinson, 2012). While the extant literature typically treats institutional quality as a static determinant of long-run growth or the product of exogenous regime shifts, we propose a dynamic mutation model. 
+
+We argue that institutions initially engineered for rapid resource mobilization can endogenously transform into growth-retarding traps through negative feedback loops involving distributional skews and policy responses.
+
+In the Chinese experience, the post-1978 "growth miracle" was anchored by a triad of interlinked arrangements: the hukou (household registration) system, land-finance mechanisms, and a decentralized authoritarian policy apparatus. While these institutions effectively bypassed market frictions during early-stage industrialization, they have matured into self-reinforcing rigidities.  These rigidities elevate transaction costs, catalyze factor misallocation, and diminish the structural elasticity of the economy, eventually rendering traditional countercyclical policies impotent.
+
+2.2 The Hukou-Land Dualism: The Foundational Trap
+
+The foundational layer of China’s endogenous trap is the Hukou-Land Dualism. Historically, the hukou regime created a bifurcated labor market that ensured a steady supply of low-cost migrant labor for coastal manufacturing, while the collective land-tenure system enabled local governments to act as “monopoly developers,” monetizing rural land to finance infrastructure and industrial clusters.
+
+At the time, proponents of reform argued that abolishing hukou would not trigger uncontrolled urban influx or slums. Migration would self-select into a stable equilibrium shaped by labor demand, wages, and transaction costs. The core challenge, however, lay in the inseparability of hukou and rural land rights: without strengthening farmers’ disposal, transfer, and mortgage rights, migrants would remain trapped in limbo. Drawing on Coase and North, ambiguous property rights and high transaction costs would lock economies into low-efficiency equilibria. Partial reforms later showed that migrant outcomes depend primarily on employment opportunities rather than identity—a view aligned with Phelps (1967, 1968) and Autor, Dorn, and Hanson (2013, 2016).
+
+However, the marginal utility of this dualism has turned negative. Persistent residency restrictions inhibit human capital accumulation and labor mobility, while ambiguous rural land rights prevent households from realizing the full asset value of their holdings. The core of the trap remains its inseparability: migrants cannot fully exit agriculture due to weak land-transferability, yet remain excluded from urban social safety nets due to hukou barriers. This dual lock-in suppresses the permanent-income expectations of roughly 300 million migrant workers (and their families), imposing a structural ceiling on domestic consumption and aggregate demand.
+
+2.3 Regional Convergence Clubs and Institutional Path Dependence 
+
+These micro-level frictions aggregate into a pattern of spatial misallocation and "club convergence." While provinces converge within distinct Eastern, Central, and Western clusters, the inter-cluster gaps remain persistent, driven primarily by institutional path dependency rather than geographic endowments. Labor market segmentation, coupled with an inland reliance on State-Owned Enterprises (SOEs) and land-revenue dependency, has entrenched a "Low-Equilibrium Trap" in the West and Central regions (Dong, 2004). These provinces consistently exhibit higher wage polarization (α) and more severe monetary insulation Rm, demonstrating that liberalization in product and capital markets cannot offset the drag of foundational institutional rigidities.
+
+2.4 Policy Endogeneity and the Volatility Feedback Loop
+
+The final pillar of our framework is Policy Endogeneity. In China, macroeconomic policy does not function as an exogenous stabilizer; rather, it is a reactive variable shaped by underlying institutional constraints and distributional pressures. Because the state must navigate the frictions of the hukou and land systems, it frequently resorts to high-frequency policy pivots—averaging two to four major reversals annually—to maintain short-term stability.
+
+This volatility is not accidental but endogenous to the trap. Each policy reversal amplifies market uncertainty and erodes the incentives for long-term productivity-enhancing investment. Instead of dampening the business cycle, policy responses have become a source of "institutional noise" that reinforces the deceleration trend. Together, the Hukou-Land Dualism, regional path dependency, and policy endogeneity form a closed, self-reinforcing system where yesterday’s catalysts have become today’s binding constraints. ①
+
+3. Diagnostic Indices: Monetary Insulation and Wage Polarization
+
+To operationalize the institutional traps described above, this paper introduces two diagnostic indices.
+
+3.1 The Rm Index: Monetary Policy Transmission Insulation
+
+The Rm index measures the extent to which housing-related financialization and land-finance dependence insulate the real economy from conventional monetary policy impulses. It is defined as:
+
+Rmₜ = (RRRₜ × iₜ) / (THEₜ / Incomeₜ)
+where RRRt  is the reserve requirement ratio, it  is the real interest rate (approximated by the one-year LPR), and THEt / Incomet represents the household housing expenditure burden (mortgage payments plus rent as a share of disposable income).
+
+The index captures a nonlinear attenuation effect: as the housing burden rises, a larger share of monetary easing is absorbed by debt servicing and balance-sheet repair rather than new consumption or investment. Empirical results show that Rm declined monotonically from a peak of 0.077 in 2008 to 0.0064 in 2025, crossing the critical exhaustion threshold of 0.01 around 2023. Below this threshold, the output elasticity of broad money (M2) falls sharply to approximately 0.12.
+
+Spatial heterogeneity is pronounced. Tier-1 cities exhibit the lowest Rm values (around 0.004), while Tier-3 cities remain closer to the functional threshold. Cross-country comparisons confirm that China’s land-sale model produces markedly lower Rm than property-tax-based systems in the United States and the European Union.
+
+Table 1&2: Evolution of the Rm Index: Time Series and Cross-Country Comparison
+The Rm index of monetary policy transmission insulation over time in China and selected comparator economies. Lower values indicate stronger insulation (weaker transmission). China’s land-sale model produces distinctly lower Rm compared to property-tax-based systems. Data sources: PBoC, BIS, NBS, and national central banks.
+
+Notes: Author’s calculations. See Appendix A for model details and data sources. Rm threshold = 0.01.
+
+Notes: Author’s calculations. See Appendix A for model details and data sources. 
+3.2 The Wage Polarization Index (α)
+
+The wage polarization index (α) quantifies distributional frictions by measuring the relative stagnation of real wage growth for the bottom 40 percent of earners compared to the median wage:
+
+α=1−(ΔwP40 /Δwmedian )
+
+Values of α ≥ 0.80 indicate severe wage traps, in which bottom-tier workers capture very little of median wage gains. From 2001 to 2025, mainland China records a national α of approximately 0.8110, with western provinces reaching 0.8684. This wage trap is closely linked to hukou barriers and land-finance dependence. A complementary β index (bottom-40% wage growth relative to per capita GDP growth) further confirms macro-decoupling.
+
+Table 3&4: Wage Polarization Index (α) by Region and Selected Economies (2001–2025 averages)
+The wage polarization index (α) measuring the relative stagnation of bottom-40% real wage growth compared to the median. Higher values indicate more severe wage traps. Mainland China, especially western provinces, shows high internal polarization, while Hong Kong exhibits collective macro-decoupling.
+Notes: Author’s calculations. See Appendix A for model details and data sources. α threshold = 0.80.
+Notes: Author’s calculations. See Appendix A for model details and data sources. 
+The (α) index demonstrates significant cross-system robustness by capturing distinct institutional responses to distributional pressures. In Hong Kong, the notably low (α) (0.093) reflects a laissez-faire institutional path; however, this market flexibility coexists with a unique 'collective macro-decoupling'—where localized wage growth aligns with the median, yet becomes decoupled from broader regional economic expansion. Conversely, Germany’s moderate (α) (0.4371) reflects the 'Social Market Economy' model, where collective labor-market institutions effectively compress the wage structure to mitigate polarization. These contrasting patterns confirm that the (α) index serves as a sensitive diagnostic tool, distinguishing between Mainland China’s structural dual-track friction and the nuanced path-dependent outcomes in advanced liberal and social-coordinated economies.
+3.3 Joint Dynamics and Threshold Effects
+The two indices interact to create a powerful dual lock. When Rm < 0.01 (monetary insulation) and α ≥ 0.80 (wage trap) occur simultaneously, conventional fiscal and monetary stimuli are largely neutralized. 
+
+Threshold regressions and 2SLS estimations, using land-fiscal dependence and residency reform pilots as instruments, confirm that crossing these zones is associated with statistically significant declines in TFP growth.
+
+These diagnostic tools are transparent, replicable, and comparable across regions and countries, providing a practical way to monitor the severity of institutional traps in real time.
+
+4. The Dual Lock: Joint Effects on Policy Effectiveness and TFP
+
+The central contribution of this paper is to demonstrate that the Rm and wage polarization (α) indices do not operate in isolation, but interact to create a dual institutional lock that severely constrains macroeconomic performance.
+
+4.1 The Dual-Lock Mechanism
+
+When the economy simultaneously enters the Rm < 0.01 zone (monetary insulation) and the α ≥ 0.80 zone (severe wage trap), conventional counter-cyclical policies lose effectiveness through two complementary channels:
+
+Upstream channel (Rm): Liquidity injections and interest rate reductions are largely absorbed by existing housing debt servicing and land-related balance-sheet repair, rather than translating into new consumption or productive investment.
+
+Downstream channel (α): Suppressed wage growth among the bottom 40 percent weakens aggregate consumption demand and human capital investment, thereby reducing the multiplier effects of fiscal stimulus.
+
+This dual lock mechanism helps explain why large-scale monetary and fiscal interventions since 2012 have produced progressively smaller impacts on real GDP growth and investment.
+
+4.2 Empirical Evidence
+
+Using provincial panel data from 2001 to 2025, we estimate threshold regressions and instrumental variable models. Land-fiscal revenue dependence serves as a strong instrument for housing burden (THE/Income), while historical residency reform pilots instrument for wage polarization. After controlling for province and year fixed effects, initial income levels, and industrial structure, the identification strategy satisfies relevance and exclusion restrictions.
+
+The results are robust and economically meaningful. Crossing the dual threshold (Rm < 0.01 and α ≥ 0.80) is associated with:
+A 70–75% reduction in monetary policy transmission elasticity;
+A decline in annual TFP growth of 1.4–1.8 percentage points;
+Substantially lower fiscal multipliers.
+Spatial patterns reinforce the diagnosis: western provinces, which suffer from the most severe institutional frictions, exhibit the deepest dual-lock effects, while eastern coastal provinces are relatively less constrained.
+
+4.3 Counterfactual Simulations: The Reform Dividend
+
+To quantify the potential gains from institutional reform, we calibrate a growth model incorporating the two diagnostic indices (see Appendix A for details):
+where E is the equal-rights reform index (0 = status quo, 1 = full hukou portability and land rights liberalization).
+
+Table 5: Counterfactual Growth Simulations under Equal-Rights Reform
+Simulated potential growth rates under different levels of equal-rights reform (E-index). The model incorporates improvements in monetary transmission (Rm) and reductions in wage polarization (α). Full reform (E=1) delivers a substantial growth dividend, particularly in lagging regions.
+
+Notes: Author’s calculations. See Appendix A for model details and data sources. By simulating E across the [0,1] interval, the model predicts the growth dividend triggered by institutional unlocking.
+Simulations based on 2025 parameter values show that moving from the status quo (potential growth ≈ 4.5%) to full reform (E = 1) could raise potential growth by 1.8–1.93 percentage points. The gains are largest in western and central regions, implying that institutional reform would also help narrow spatial disparities. 
+
+These results are consistent with the view that inclusive institutional change is efficiency-enhancing rather than purely redistributive. The findings remain robust across alternative specifications, lag structures, and baseline growth assumptions.
+
+4.4 Robustness Discussion 
+
+The 2SLS results, controlling for province-fixed effects and initial conditions, consistently show a robust negative impact of the dual lock on TFP. However, recognizing the complexity of institutional identification, we acknowledge that the validity of our exclusion restriction—specifically regarding the use of residency reform pilots as an instrument for wage polarization—rests on the assumption that such reforms influence aggregate growth primarily through distributional channels. Given the potential for unobserved confounders, such as the heterogeneity of local fiscal competition, it is plausible that local governments might deploy reform pilots strategically to attract capital or optimize fiscal streams, thereby exerting a direct, independent effect on TFP. While our current specification satisfies standard relevance tests, future extensions could further disaggregate this fiscal heterogeneity to isolate the purely distributional effect of hukou liberalization from its indirect fiscal consequences.
+5. Conclusion
+
+This paper has shown that institutional traps are the primary driver of China’s endogenous growth deceleration over the past quarter century. Arrangements that once enabled rapid industrialization and urbanization — the hukou-land dual system, land-finance mechanisms, and decentralized policy-making — have gradually evolved into self-reinforcing constraints.
+
+By developing two diagnostic indices — the Rm index of monetary transmission insulation and the wage polarization index (α) — we demonstrate that when these traps cross critical thresholds (Rm < 0.01 and α ≥ 0.80), conventional macroeconomic policies become largely ineffective and Total Factor Productivity (TFP) growth suffers structural decline. The empirical evidence reveals a powerful dual lock: upstream monetary easing is absorbed by housing-related commitments, while downstream wage stagnation suppresses consumption and human capital formation. This mechanism provides a coherent institutional explanation for the persistent stimulus fatigue observed since the early 2010s.
+
+Counterfactual simulations indicate that substantive equal-rights reforms — particularly full hukou portability and secure, transferable rural land rights — could raise potential growth by 1.8–1.93 percentage points, with disproportionately larger gains in lagging regions.
+
+Our findings have several implications. First, they highlight the dynamic nature of institutions: arrangements that are growth-enhancing in one phase can become extractive in another. Second, they underscore the limits of conventional demand-side management in economies with deep institutional frictions. Third, they suggest that “equal-rights” reform should be viewed not merely as a matter of social equity, but as a central requirement for restoring long-term growth potential.
+
+While our current framework emphasizes the upstream monetary transmission channel, the 'Dual Lock' mechanism is inextricably linked to the fiscal-monetary nexus characteristic of the Chinese economy. Specifically, the interplay between local government hidden debt and central bank liquidity injections creates a systemic circularity that warrants deeper investigation. A critical extension of our model would involve the dynamic integration of 'fiscal cliff' dynamics with monetary transmission efficiency. By explicitly modeling how local fiscal constraints necessitate, and are subsequently enabled by, accommodative monetary cycles, future research can further elucidate the endogenous nature of institutional traps. Incorporating this fiscal-monetary feedback loop would not only make the Dual Lock mechanism more robust but also provide a more nuanced understanding of how policy coordination failure contributes to the observed stimulus fatigue.
+Future research could extend this framework through formal DSGE modeling of the dual-lock mechanism, comparative studies of institutional traps in other middle-income economies, and rigorous evaluation of ongoing hukou and land reform pilots. Replication files and detailed data appendices are available to facilitate further validation and extension.
+
+China’s experience offers a broader lesson for transition and developing economies: sustaining long-run growth requires not only sound macroeconomic policies but also continuous and deliberate institutional adaptation toward greater inclusiveness. Without such reforms, endogenous deceleration risks becoming a persistent equilibrium rather than a temporary phase.
+
+
+
+
+Endnotes:
+The research has paralleled and converged with Acemoglu and Robinson’s inclusive institutions thesis by offering a China-specific model of endogenous deceleration grounded in empirical diagnostics. For a detailed reconstruction of the raw data and institutional timeline supporting this logical chain, see Dong (2025).
+
+
+References
+Acemoglu, Daron, and James A. Robinson. 2012. Why Nations Fail: The Origins of Power, Prosperity, and Poverty. New York: Crown Business.
+Autor, David H., David Dorn, and Gordon H. Hanson. 2013. "The China Syndrome: Local Labor Market Effects of Import Competition in the United States." American Economic Review 103(6): 2121–2168.
+Autor, David H., David Dorn, and Gordon H. Hanson. 2016. "The China Shock: Learning from Labor-Market Adjustment to Large Changes in Trade." Annual Review of Economics 8: 205–40.
+Blanchard, Olivier, and Francesco Giavazzi. 2006. "Rebalancing Growth in China: A Three-Handed Approach." China & World Economy 14(4): 1–11.
+Brandt, Loren, Johannes Van Biesebroeck, and Yifan Zhang. 2013. "Creative Accounting or Creative Destruction? Firm-Level Productivity Growth in Chinese Manufacturing." Journal of Development Economics 97(2): 188–202.
+Dong, Xian'an. 2004. "Regional Inequality in China: Stylized Facts and Hypotheses Testing, 1952–2002." In Income Inequality and Poverty in Transition China, edited by Fang Cai and Guanghua Wan, 25–47. Helsinki: UNU-WIDER.
+Dong, Xian'an. 2025. "Endogenous Growth Deceleration in China 2001–2025." SSRN Working Paper No. 5404920. https://ssrn.com/abstract=5404920.
+García-Herrero, Alicia, and Valentin Sautner. 2023. "Can Chinese Growth Defy Gravity?" Bruegel Policy Brief 14/2023.
+Glawe, Linda, and Helmut Wagner. 2022. "The Deep Determinants of the Middle-Income Trap in China: A Provincial Perspective." Journal of Comparative Economics 50 (2): 412–432.
+Hsieh, Chang-Tai, and Peter J. Klenow. 2009. "Misallocation and Manufacturing TFP in China and India." Quarterly Journal of Economics 124(4): 1403–1448.
+Mian, Atif, and Amir Sufi. 2014. House of Debt: How They (and You) Caused the Great Recession, and How We Can Prevent It from Happening Again. Chicago: University of Chicago Press.
+Myerson, Roger B. 2007. "Mechanism Design: How to Implement Social Goals." American Economic Review 97(2): 1268–1279.
+Myerson, Roger B. 2011. "Political Economics and Political Economy." In Handbook of Political Economy, edited by Torsten Persson and Guido Tabellini, 395–416. Amsterdam: North-Holland.
+North, Douglass C. 1990. Institutions, Institutional Change and Economic Performance. Cambridge: Cambridge University Press.
+Phelps, Edmund S. 1967. "Phillips Curves, Expectations of Inflation and Optimal Unemployment over Time." Economica34(135): 254–281.
+Phelps, Edmund S. 1968. "Money-Wage Dynamics and Labor-Market Equilibrium." Journal of Political Economy 76(4, Part 2): 678–711.
+Rozelle, Scott, Xiaobing Wang, Linxiu Zhang, and Jikun Huang. 2010. "Moving Beyond Lewis: Employment and Wage Trends in China's High- and Low-Skilled Industries." China Economic Review 22 (4): 573–584.
+Song, Zheng, Kjetil Storesletten, and Fabrizio Zilibotti. 2011. "Growing Like China." American Economic Review 101(1): 196–233.Appendix A. Mathematical Appendix
+A.1 The Triple-Attenuator Growth Model
+To quantify the impact of institutional frictions on potential growth, we construct a calibrated growth function that integrates the two diagnostic indices:
+Core Equation:
+
+
+
+
+
+Where:
+gˉ 0 =4.5% represents the post-attenuation empirical potential growth rate under the institutional Status Quo (E=0).
+1+ϕE is the Direct Factor Logistics Optimization Bracket, capturing the direct efficiency gains of land-market integration and residency liberalization on production-side factor mobility, calibrated at ϕ=0.28.
+[1+θ⋅α(0)]/[1+θ⋅α(E) ] is the Wage Polarization Friction Reduction Bracket (Distributional Dividend Channel). As substantive equal-rights reforms deepen, E↑⟹α(E)↓, representing the alleviation of bottom-40% wage stagnation. Because α(E) enters the denominator, its compression drives a monotonic increase in the overall multiplier. Here, θ=0.31 is the structural distributional elasticity calibrated from the 2SLS estimation of TFP loss recovery (ΔTFP≈θ⋅Δα), with baseline polarization α(0)=0.81, and α(E)=α(0)(1−γE) where γ=0.37.
+[1−λ/Rm(E) ]/[1−λ/Rm(0)] is the Monetary Transmission Insulation Recovery Bracket (Financial De-insulation Channel). Transitioning away from land-finance and housing-debt lock-in increases the endogenous transmission efficiency index, E↑⟹Rm(E)↑. This reduces the systemic financial friction Rm(E)λ , mapping onto an expanding macroeconomic policy potency frontier. The baseline index is Rm(0)=0.86, the endogenous evolution matches Rm(E)=Rm(0)(1+E), and λ=0.082 is the calibrated financial friction parameter.
+
+Calibration (2025 baseline):
+Rm (E)=0.86×(1+E), Monetary transmission insulation index. The initial value of 0.86 is calibrated based on current THE/Income (35%), RRR (7.5%), and real interest rates (4%).
+α(E)=0.81×(1−0.37E), Uses the measured national average α value of 0.81 as the starting point (E=0). At E=1, α falls to 0.51.
+θ=0.31, Distributional elasticity coefficient. This value is calibrated to match the 2SLS regression results in Section 5.2 (where a 0.1 change in α leads to an approx. 1.6% change in TFP) (Dong, 2025).
+ϕ=0.28
+
+A.2 Simulation Results
+By simulating E across the [0,1] interval, the model precisely predicts the growth dividend triggered by institutional unlocking. See main text table 5: Counterfactual Growth Simulations under Equal-Rights Reform
+Key Findings:
+Early reforms yield the highest marginal returns.
+The Rm channel (monetary transmission improvement) accounts for 65–72% of the total growth dividend.
+Full reform raises potential growth from approximately 4.5% to 6.43%.
+
+A.3 Core Index Formulas
+Rm Index (Monetary Insulation): Rmₜ = (RRRₜ × iₜ) / (THEₜ / Incomeₜ)
+See main text table 1&2: Evolution of the Rm Index: Time Series and Cross-Country Comparison.
+Key Data Insights: Rm represents the ratio of financial regulatory/rate pressure against the household debt service capacity.
+The 2008 Peak (0.0771): This represents the maximum "policy firepower" before the debt burden began its steep climb.
+The 2023–2025 Collapse: Rm falls below 0.01. In this zone, (monetary stimulus) is so small relative to the 35% household burden that M2 injections fail to stimulate consumption.
+RRR (Reserve Requirement Ratio): Weighted average of the People's Bank of China (PBoC) statutory reserve requirements. Source: PBoC Annual Reports / CEIC Data; i(Interest Rate): 2001–2018: 1-Year Benchmark Lending Rate (weighted annual average); 2019–2025: 1-Year Loan Prime Rate (LPR). Source: PBoC Monetary Policy Department.
+THE/Income (Housing Burden Proxy): Baseline: BIS Debt Service Ratio (DSR) for Private Non-Financial Sector. Calibration: Scaled to account for China's high down-payment ratios and mortgage-specific weightings, rising from historical 10% levels to a 35% burden ceiling by 2025. Source: BIS Statistics / NBS Household Expenditure Data (Adjusted)/PBOC (China)/BLS/FRED (US)/Eurostat/ECB (EU)/national statistical offices/central banks.
+Validation: shows that at Rm < 0.01, the M2/GDP elasticity hits its floor (0.12): monetary expansion stabilizes balance sheets but fails to boost consumption/investment.
+
+Institutional Divergence
+
+China (Land-Sale Model): 35% THE locks liquidity in rigid mortgage debt servicing. One-time land fees create "fortress effect"—easing stabilizes bank assets but bypasses consumption (Rm=0.0062).
+Property-Tax Model (US/EU/Brazil): Low THE (11-23%) + recurring taxes enable monetary penetration to households (Rm=0.011-0.1033).
+Japan exception: Low Rm (0.0062) reflects ZLB liquidity trap, not housing insulation (THE=7.4%).
+Implication: China's land-finance dependence uniquely amplifies housing insulation vs. peers.
+Wage Polarization Index (Distributional Traps and TFP Ceiling): α=1−(ΔwP40 /Δwmedian )
+See main text table 3&4: Wage Polarization Index (α) by Region and Selected Economies (2001–2025 averages).
+Note on Methodology: The α (Club40pct) coefficient measures the elasticity of the bottom 40% income growth relative to the median. A higher α (closer to 1.0) indicates a more significant "Club40pct Trap," where the lower-income brackets are increasingly decoupled from general economic expansion.
+Empirical results show that when α≥0.80, TFP growth suffers structural deceleration due to compressed bottom-tier consumption and the failure of human capital allocation.
+Western China (e.g., Gansu/Guizhou): α≈0.87. Applying the model reveals its potential growth is suppressed below 4.1%, indicating severe "institutional lock-in."
+Germany: α≈0.44. The model maps this to a high-efficiency path under a stable labor share.
+
+Robustness & Sensitivity Analysis
+Baseline Sensitivity: If the 2026 global environment worsens, lowering the baseline growth to 4.0%, the repair effect of E=1 would still pull potential growth back to approximately 6.0%.
+Regional Gradient Effect: The equation successfully explains the "East-to-West" efficiency decline—the rise in αassociated with westward geographic shifts is automatically converted by the g(E) function into an approx. 0.56%TFP loss.
+A.4 Robustness Notes
+Results are robust to ±0.5 percentage point changes in baseline g0.
+Alternative functional forms (e.g., logistic saturation for Rm) yield qualitatively similar outcomes.
+A full replication package, including data sources and code, is available from the corresponding author.
+
+A.5 Formulas Summary (with Variable Annotations)
+Migration equilibrium (Dong 2001, 2025):: where J∗ = urban employment stock; Ld = labor demand; Ls = labor supply; Wu  = urban wage; Chukou  = hukou transaction costs; Um  = migrant expected utility; Cmig  = migration cost; Cunemp = unemployment risk; Cruralopp  = rural opportunity cost.
+Institutional migration leakage (Dong 2004): where wL  = marginal labor wage; Nw  = actual western migration; Ne∗  = ideal net flow; φ = institutional leakage factor.
+Long-run growth and policy endogeneity: g=G(I,D,P),P=P(I,D,Θ) where g = long-run growth; I = institutional distortions; D = endowments+distributional structures; P = policy vector; Θ = regime risk preferences and elite configuration.
+Dynamic optimization of policy: subject to Ω={A,K,L,R,G}; price lag: ptd =αpt−τ +(1−α)εt  where β = discount factor; U = utility; C = consumption; I = investment; Ω = constraint set (A=distortions, K=capital, L=labor, R=resources, G=governance); α = adjustment speed; τ = NDRC lag.
+Infrastructure efficiency: Einfra =f(Open,Comp,Check)×min(Steelpc ,Rglobal ) where Open, Comp, Check = openness, competition, and supervision; Steelpc  = per-capita steel consumption; Rglobal  = global resource constraint.
+Terms-of-trade deterioration: ΔToT=f(soybean, crude oil imports)<0 where ToT = terms of trade.
+Housing demand decomposition: Dh =Dspec (re ,Policy,Land)+Dp (Pop) where Dh  = total housing demand; Dspec  = speculative demand; re  = expected real rate; Dp  = population-driven demand.
+Rm index (2019 innovation):                                         RRR = reserve requirement ratio;  i = real interest rate;  THE = total housing expenditure (mortgage + rent).
+Normative core (equal rights endogenization): g=G(I−E,D,P),S=S(E,D) where E = substantive equal rights (hukou/land/labor equality); S = institutional longevity/stability.
+Structural VAR for inflation asymmetry:   where Yt  = vector of macroeconomic variables; Ai  = lag coefficients; B = policy transmission matrix; εt  = structural shocks.
+A.6 Data Sources (all 2025–2026 releases; variable-specific)
+IMF World Economic Outlook (Jan/Feb 2026) and World Bank China Economic Update (Jun 2025) → base growth
+PBoC monetary policy statements (2026), NBS Households Income & Consumption Expenditure (2025), World Bank/IMF (2025) → Rm calibration (RRR, i, THE/income)
+ILO Global Wage Report (2024–25) and World Bank PovcalNet 
+The datasets include monthly series from 2015–2026 covering PBoC RRR, LPR, Housing Burden Ratios (THE), and P40 wage deciles. A full replication package is available via the SSRN paper page or by contacting the author.
+A.7 Key Technical Notes:
+Rm Scaling: Raw Rm(=0.0086)×100=0.86 to match calibration.
+Lead-Lag Structure: L3.Rm (3-month lag) captures NDRC/PBoC transmission τ∈[2,4] months, 
+   consistent with 2-4 annual policy U-turns (3-6 month cycles, main text).Housing Financialization and Monetary Policy Insulation: The Rm Index from China (2008-2025)
+
+
+Xian'an Dong
+Ph.D ABD, Peking University 
+Independent Economist, Hong Kong tungsinon@gmail.com
+March 2026
+https://ssrn.com/abstract=6490460 
+
+Abstract
+
+China's aggressive monetary easing since 2008—over ten RRR cuts and 500bps rate reductions—coincided with real GDP growth elasticity to M2 collapsing from 0.48–0.50 to 0.12 by 2025. This paper introduces the Rm index, Rmₜ = (RRRₜ × iₜ) / (THEₜ / Incomeₜ), quantifying a novel institutional mechanism: housing-driven monetary policy insulation as household housing expenditure surged past 35% of disposable income. Peaking at 0.077 in 2008, Rm fell monotonically below the 0.01 exhaustion threshold post-2023, when conventional multipliers vanished.
+
+Time-series analysis, Hansen threshold regressions (γ₁=0.020, γ₂=0.01), and IV estimates using provincial land-fiscal dependence (F=28.4) confirm causality. Cross-country comparisons reveal China's land-finance model generates uniquely severe insulation versus property-tax peers (Brazil Rm=0.1033). Spatial heterogeneity shows Tier-1 cities (Rm≈0.0043) suffer sharper effects than Tier-3 (Rm≈0.0109).
+
+Policy simulations indicate reducing THE/Income to 25% via property taxes and land reform restores 0.5–0.7pp GDP growth per 100bps cut. The Rm framework offers emerging economies a replicable diagnostic for housing financialization traps, emphasizing institutional redesign over exogenous shocks.
+
+
+Keywords: monetary policy transmission, housing financialization, land finance, threshold regression, institutional path dependence, policy insulation, China
+
+JEL Classification: E52, E44, G51, O11, R31
+
+
+
+
+
+
+
+
+1. Introduction
+
+Despite over a decade of aggressive monetary easing—including over ten RRR cuts and a cumulative 500 basis-point decline in benchmark lending rates—China's real economy has shown a striking collapse in responsiveness to monetary expansion. Real GDP growth elasticity with respect to M2 plunged from 0.48–0.50 in the late 2000s to 0.12 by 2025, defying explanation by external shocks or demographics alone (Dong, 2026a).
+
+We argue this reflects a housing-driven "policy insulation" mechanism rooted in financialization and deep institutional path dependence. As the household housing expenditure-to-disposable-income ratio (THE/Income) surged from 15.5% in 2008 to over 35% by 2025, household resources became increasingly locked into mortgage payments, rent, and related liabilities. This structural shift crowded out interest-sensitive consumption and private investment, severing conventional channels through which lower policy rates and liquidity injections stimulate aggregate demand.To quantify this insulation effect, we introduce the Rm index: Rmₜ = (RRRₜ × iₜ) / (THEₜ / Incomeₜ),
+
+
+
+
+where RRRt is the reserve requirement ratio, it is the benchmark lending rate (or LPR post-2019), and THEt/Incomet captures the household housing burden. The index peaked at 0.077 in 2008 and declined monotonically thereafter, falling below an empirically identified exhaustion threshold of 0.01 after 2023. Below this threshold, conventional monetary multipliers effectively collapse.
+
+This paper makes three main contributions. First, it formalizes the micro-foundations of a "housing debt trap," where rising housing expenditure mechanically severs monetary policy transmission to real activity by locking household resources into debt service.
+
+Second, it validates the Rm index through 2008–2025 time-series analysis and cross-country comparisons with India, Brazil, and Korea, revealing China's land-based local government finance generates uniquely severe policy insulation relative to property-tax-dependent peers.
+
+Third, threshold regressions and policy simulations demonstrate that reducing the housing expenditure ratio to 25%—via property tax introduction and land-finance restructuring—restores 0.5–0.7 GDP growth points per 100bps rate cut, with spatial heterogeneity showing Tier-1 cities suffer acutely higher insulation.
+
+2. Literature Review
+2.1 Conventional Monetary Transmission
+
+Standard models assume policy rates affect demand via intertemporal substitution, with emerging markets showing larger multipliers under credit constraints (Calza et al., 2007; Elbourne, 2008). Critical gap: These frameworks abstract from housing cost rigidities that lock household budgets, compressing interest-sensitive spending—a blind spot when housing crowds out other demand.
+
+2.2 China's Monetary Policy Specificity
+
+Post-2008 easing (RRR cuts + infrastructure) yielded diminishing returns as housing financialized: land revenue dependence → price surges → debt lock-in. Existing work documents regional heterogeneity (Yang et al., 2017) and hukou distortions (Au & Henderson, 2006), but lacks a time-varying, operational index linking housing burdens to transmission efficacy.
+
+2.3 Institutional Path Dependence
+
+China's hukou-land-finance-financial repression triad—successful for industrialization—now generates policy ineffectiveness (North, 1990). Key distinction: Unlike property-tax peers (India, Brazil, Korea), China's land-sale model amplifies insulation. Literature remains descriptive, missing quantitative housing-transmission linkage.
+
+2.4 Rm Index Positioning
+
+This paper fills the gap with Rmₜ = (RRRₜ × iₜ) / (THEₜ / Incomeₜ), explicitly parameterizing housing financialization within monetary transmission. Tractable and comparable across countries/regimes, Rm bridges macro-monetary, institutional, and housing literatures, offering development economics a diagnostic for financialization traps.
+
+3. Data and Measurement
+3.1 Rm Index Construction
+We construct the Rm index as a formal quantitative measure of housing‑driven monetary policy insulation (Dong, 2026a). Define
+
+where: RRRt​ is the annual average reserve requirement ratio for large depository institutions (People’s Bank of China), it​ is the annual average one-year benchmark lending rate (or Loan Prime Rate, LPR, after 2019), and THEt​/Incomet​ is total housing expenditure—mortgage principal + interest + rent—as a share of urban household disposable income. 
+Key innovation: The Rm index scales monetary policy intensity by the household housing burden. When THE/Income exceeds 30–35%, a growing share of household income is absorbed by housing-related debt service, weakening interest-sensitive consumption and investment. In this way, the index captures the insulation effect associated with China’s land-finance-driven housing financialization.
+Data processing: Mortgage service is imputed from the NBS 70-city house price index under a 70% LTV and a 20-year amortization schedule. Rent and maintenance are drawn from NBS urban household survey data and expressed as shares of urban disposable income. The resulting housing burden series is normalized to facilitate comparisons across time and regions.
+Table 1: Rm Index Components and Sources
+
+
+Spatial Heterogeneity and Identification
+The Rm index reveals pronounced spatial heterogeneity across city tiers. Using national parameters (RRR=7.0%, real rate i=3.1%) and public data, Rm is markedly lower in Tier-1 cities (0.0043) than Tier-2 (0.0072) and Tier-3 (0.0109), reflecting higher housing burdens in urban cores.
+Mechanism: Higher burdens in Tier-1 cities amplify insulation, consistent with housing financialization theory.
+Identification: Provincial land-fiscal revenue share instruments THE/Income (first-stage F=28.4), satisfying relevance and exclusion (national PBOC policy orthogonal to local land quotas post-1994 tax reform).
+Table 2: Rm Index by City Tier (2025)
+Notes: Proxy RRR = 7.0% and real rate i = 3.1% (PBOC, 2025). THE/Income follows BIS Debt Service Ratio definition (mortgage principal + interest + rent as % of disposable income). Estimates derive from ULI 2025 Asia Pacific Home Attainability Index (price-to-income, rental burdens); NBS 70-City Price Index & Urban Household Expenditure Survey (2025); Global Property Guide/Numbeo 2025 (rent-to-income ratios). Approximations based on public aggregate data; NBS does not publish official city-tier housing debt-service ratios. Replication details in online appendix.
+To establish causality and address endogeneity in housing burden (THEt / Incomet), we employ an instrumental variables (IV) strategy using provincial land-fiscal revenue share (land sales as % of total provincial fiscal revenue).
+
+
+IV Validity:
+Relevance: Strongly predicts housing costs via land-use controls and off-budget financing (Xu, 2019; Chen et al., 2023; He et al., 2025)
+Exclusion: Exogenous to national PBOC policy shocks; provincial land quotas predate 1994 tax-sharing reform
+First-stage F-statistic = 28.4 (> Stock-Yogo critical value), confirming instrument strength. Second-stage shows instrumented housing burden sharply reduces Rm index, isolating housing-driven insulation.
+Table 3: 2SLS Estimates of Housing Burden on Rm Index
+Notes: ***p<0.01. Controls: provincial GDP per capita, population growth, year FE. Instrument: provincial land-fiscal revenue share (2015-2024 average). Standard errors in parentheses. F-statistic exceeds Stock-Yogo critical value.
+Interpretation: Land-fiscal dependence causally raises housing burden (F=28.4), which sharply reduces Rm index, isolating housing-driven insulation from confounders.
+3.2 Summary Statistics and Threshold Identification
+Causal chain confirmed: Land-fiscal dependence → housing burden → Rm decline (F=28.4), isolating insulation mechanism.
+Exhaustion threshold: Rm = 0.01 separates transmission-effective regime (2008-2022) from insulation regime (2023-2025), when debt-service lock-in renders easing ineffective.
+Table 4: Rm Index Time Series (Selected Years)
+Sources: PBOC, NBS, BIS; replication package available.
+3.3 Cross-Country Comparators
+China's land-finance model generates uniquely severe insulation (Rm=0.0062) versus property-tax peers, despite comparable easing efforts.
+Table 5: Rm Index Cross-Country Comparison (Recent Averages) 
+Notes: BIS Debt Service Ratio (THE/Income). Sources: NBS/PBOC (China); BLS/FRED (US); Eurostat/ECB (EU); national statistical offices/central banks.
+Key insight: Despite easing, China's 35% housingU burden + land-sale dependence traps liquidity in debt service, unlike property-tax systems enabling household penetration. Japan shares low Rm but via ZLB, not structural insulation.
+Institutional Divergence
+
+Core mechanism: Despite comparable RRR levels, transmission diverges by fiscal institutions.
+China (Land-Sale Model): 35% THE/Income locks liquidity in rigid mortgage debt servicing. One-time land fees create "fortress effect"—easing stabilizes bank assets but bypasses consumption (Rm=0.0062).
+Property-Tax Model (US/EU/Brazil): Low THE/Income (11-23%) + recurring taxes enable monetary penetration to households (Rm=0.011-0.1033).
+Japan exception: Low Rm (0.0062) reflects ZLB liquidity trap, not housing insulation (THE/Income=7.4%).
+Implication: China's land-finance dependence uniquely amplifies housing insulation vs. peers.
+4. Empirical Findings
+4.1 Time-Series Analysis
+
+Table 4 shows Rm declining from 0.077 (2008) to 0.0062 (2025), crossing the 0.01 threshold in 2023 as THE/Income exceeded 35%. Post-threshold easing yields no output gains, confirming housing debt trap mechanism.
+
+4.2 Cross-Country and Spatial Comparisons
+
+Table 5 reveals China's Rm=0.0062 substantially below India (0.0203), Brazil (0.1033), and Korea (0.0129), despite comparable or larger monetary easing efforts.
+
+Mechanical effect: High THE/Income mechanically compresses Rm
+Institutional effect: Property-tax systems outperform land-sale models
+Spatial confirmation: Tier-1 cities (Rm=0.0043) << Tier-3 cities (Rm=0.0109), as land-finance dependence amplifies insulation in high-price urban cores.
+
+China's monetary policy challenges thus reflect institutional path dependence, not generic emerging market headwinds.
+
+4.3 Threshold Regression Results
+
+We estimate a three-regime threshold model where monetary transmission varies with lagged Rm:
+Thresholds are endogenously determined via Hansen (2000) bootstrap thresholds:
+Table 6: Rm-Dependent Monetary Multipliers (per 1pp Rate Change)
+
+Notes: ***p<0.01, **p<0.05. Quarterly real GDP growth. IV: land-fiscal revenue share (F=28.4). 
+Controls: demographics, US ISM, VIX. Hansen thresholds: γ₁=0.020 (p=0.017), γ₂=0.010 (p=0.047). 
+Robust to: mortgage/rent ratios, city-tier FE, threshold range 0.008–0.015, Club40 wage controls. 
+Balanced panel: Jiangsu & Zhejiang (42q). Replication package in Online Appendix.
+
+4.4 Policy Simulations
+
+Counterfactual: Reduce THE/Income from 35%→25% via property tax substitution (E).
+
+E≡ share of land revenue replaced by property tax. Simulations show Rm exceeds 0.01 threshold at E≥0.32.
+
+Quantitative: Per 100bps rate cut, GDP growth rises +0.5–0.7pp at E=0.3–0.5; Rm channel explains 65–72% of gains.
+
+Early reform yields largest marginal effects: ΔE=0→0.5 lifts GDP +0.67pp via housing relief → transmission recovery.
+
+5. Policy Implications
+
+China's monetary policy insulation, as measured by the declining Rm index, implies sharply diminishing returns from broad-based easing once Rm falls below the 0.01 threshold. Structural reforms targeting housing burdens and institutional frictions are essential to restore transmission and escape the low-growth equilibrium.
+
+5.1 Short-term Measures (2026)
+
+Policymakers should prioritize targeted instruments:
+Structural relending to SMEs and innovation sectors
+Sector-specific credit allocation
+Tighter speculative housing leverage controls
+5.2 Medium-term Reforms (2027-2030)
+
+Core target: Reduce THE/Income from 35% to 25% through fiscally sustainable measures:
+Property tax (0.5% rate) → Fiscal-neutral, reduces price-to-income ratio 15%
+Land-finance restructuring → Land sales revenue share 40%→25%
+These directly ease debt-service burdens, lift disposable income, and restore Rm>0.01 transmission. Complementary wage policies for lower/middle-income groups amplify gains. Simulations: +0.5-0.7pp GDP growth per 100bps cut (Rm channel: 65-72% of impact).
+
+5.3 Long-term Institutional Redesign
+
+Macro framework: Embed Rm index as transmission early-warning indicator.
+
+Fundamental reforms:
+Reduce financial repression
+Enhance fiscal transparency
+Advance equal-rights reforms (hukou, land, labor markets)
+Endogenous effects: Resource reallocation → improved transmission → higher potential growth.
+
+Global lesson: Land-finance + housing financialization creates policy insulation traps. Property tax systems + diversified local revenues serve as preemptive safeguards for emerging economies.
+
+6. Conclusions
+
+This paper introduces the Rm index as a parsimonious measure of housing-driven monetary policy insulation in China. As THE/Income rose from 15.5% (2008) to 35% (2025), Rm declined from 0.077 (2008) to 0.0062 (2025), crossing 0.01 exhaustion threshold post-2023.
+
+Core finding: Post-2008 slowdown reflects institutional path dependence—land-finance + housing financialization—not shocks. Threshold regressions (γ₁=0.020***, γ₂=0.010**; IV F=28.4), spatial variation (Tier-1 Rm=0.0043 vs. Tier-3=0.0109) confirm causality.
+
+Policy: Property tax + land reform restore +0.5-0.7pp GDP per 100bps cut. Rm offers emerging economies a diagnostic for financialization traps.
+
+
+
+
+
+
+References
+
+Au, C.-C., Henderson, J.V., 2006. How migration restrictions limit agglomeration and productivity in China. Journal of Development Economics 80, 350-388.
+Calza, A., Monacelli, T., Stracca, L., 2007. Mortgage markets, collateral constraints, and monetary policy: Do institutional factors matter? Journal of Money, Credit and Banking 39, 527-550.
+Chen, M., Chen, T., Ruan, D., Wang, X., 2023. Land finance, real estate market, and local government debt risk: Evidence from China. Land 12, 1597.
+Coase, R.H., 1937. The nature of the firm. Economica 4, 386-405.
+Dong, X., 2026a. Endogenous deceleration in China's transition: A 25-year trilogy. SSRN Working Paper No. 5401283. https://ssrn.com/abstract=5401283
+Dong, X., 2026b. Online appendices for "Endogenous deceleration in China's transition: A 25-year trilogy." SSRN Working Paper No. 5401293. https://ssrn.com/abstract=5401293
+Elbourne, A., 2008. The UK monetary policy transmission mechanism: Evidence from a VAR approach. Journal of Macroeconomics 30, 1624-1642.
+He, Z., et al., 2025. Land (mis)allocation and local public finance in China. NBER Working Paper No. 34256.
+North, D.C., 1990. Institutions, institutional change and economic performance. Cambridge University Press, Cambridge.
+Xu, N., 2019. What gave rise to China's land finance? Land Use Policy 87, 104015.
+Yang, Z., Wu, S., Shen, Y., 2017. The effect of monetary policy on China's housing prices: A dynamic analysis in DSGE model. China Economic Review 45, 123-145.Institutional Wage Stagnation and the TFP Ceiling: Cross-Jurisdictional Evidence
+Xian'an Dong
+Ph.D ABD, Peking University 
+Independent Economist, Hong Kong tungsinon@gmail.com
+May 2026
+https://ssrn.com/abstract=6551499
+
+Abstract
+This paper introduces the Club40pct index (α) to measure wage stagnation of the bottom 40 percent relative to the median worker, along with a dual-track extension (β) that captures decoupling from per capita GDP growth. Using a panel of nine international jurisdictions and China’s provinces from 2001 to 2025, the study identifies a critical threshold (α ≥ 0.80 or β ≥ 0.85) beyond which persistent distributional friction significantly depresses Total Factor Productivity (TFP) growth.
+Severe wage traps are found in India, Hong Kong, and China’s western region, driven by different mechanisms: extreme internal divergence (high α) in India and Mainland China, and macro-decoupling (high β) in Hong Kong due to land-finance rents. Employing the 1994 tax-sharing reform and 2014 hukou pilot as instruments in a 2SLS framework, the analysis shows that a 0.1 increase in the wage-trap index reduces annual TFP growth by approximately 1.6 percentage points.
+Within China, a clear institutional gradient exists—West (α = 0.8684) > Central (α = 0.8372) > East (α = 0.7963)—rooted in land-finance dependence and hukou barriers. Counterfactuals suggest that full residency and land-rights liberalization (raising the Equal-rights Index E to 1) would lower national α to 0.51, delivering a +1.2 percentage-point annual TFP dividend nationally and up to +1.5 points in the West. Spatial autocorrelation tests confirm these patterns are institutional rather than geographic.
+The results indicate that substantive equal-rights reform is a powerful lever for alleviating wage traps and restoring long-term productivity growth. The paper reframes China’s slowdown as a solvable distributional-institutional problem and contributes to the literature on middle-income traps.
+Keywords: Club40pct, wage trap, hukou reform, land finance, TFP, institutional barriers, regional inequality
+JEL Codes: J31, D72, O15, R12, O40
+1. Introduction
+China’s post-crisis GDP growth averaged 6.1 percent annually between 2013 and 2022. However, real wage growth for the bottom 40 percent of earners lagged significantly behind the median worker. This paper introduces the Club40pct index (α) to quantify this wage stagnation and its macroeconomic consequences, providing a dynamic diagnostic tool that goes beyond conventional static inequality measures such as the Gini coefficient.
+Traditional inequality metrics capture snapshot disparities in levels but fail to measure persistent divergence in growth rates across the wage distribution. What is missing is a simple, transparent, and policy-relevant index that directly tracks the wage trap—the cumulative process by which the lowest-paid workers fall further behind the median or the broader economy year after year.
+The Club40pct index (α) is defined as:
+where ΔwP40,r,t denotes the annual real wage growth of the bottom 40 percent of earners in region r at time t, and Δwmedian,r,t is the corresponding median wage growth. An α value of 0.80 indicates that bottom-40% wages are growing at only 20 percent of the median pace, signaling severe intra-distributional stagnation.
+A dual-track extension (β) further benchmarks bottom-40% wage growth against aggregate economic performance to capture macro-decoupling:
+
+where ΔGDPpc,r,t is real per capita GDP growth. Together, α and β form a parsimonious “dynamic trap” diagnostic that links micro-level wage outcomes with macro-level growth dynamics.
+Empirical analysis reveals a distinct East–Central–West spatial gradient of institutional severity across China: West (α=0.87) > Central (α=0.84) > East (α=0.80). Crucially, these diagnostic indices provide the hitherto missing micro-foundations for the long-run endogenous growth framework developed in the author’s endogenous deceleration thesis (Dong, 2026a). Formally, the growth rate is endogenized as g=G(I,D,P(I,D,Θ)), where I denotes institutional distortions (such as land-finance dependence), D represents distributional structures (captured by the localized α), and P signifies the endogenous policy responses mediated by Θ—a parameter matrix reflecting the regime's risk preferences, stability priorities, and elite interest configurations. By embedding the equal-rights reform index E (spanning 0 for the status quo to 1 for full hukou, land-rights, and bottom-tier equality) into this structural setup, the framework effectively operationalizes the counterfactual transition path from distributional friction to TFP resuscitation.
+Building on earlier work on hukou equilibrium (Dong, 2001), convergence clubs (Dong, 2004), and policy endogeneity (2010–2012), this paper extends the framework by quantifying wage stagnation among the bottom 40 percent and directly linking distributional structures (D) to productivity ceilings. The Club40pct index operationalizes the distributional component D, while the companion Rm index (Dong, 2026b) captures monetary-policy insulation.
+Using the 1994 tax-sharing reform and the 2014 hukou pilot as instrumental variables in a 2SLS framework, the analysis establishes a causal relationship: a 0.1 increase in the Club40pct index reduces annual Total Factor Productivity (TFP) growth by approximately 1.6 percentage points. Counterfactual simulations show that full institutional liberalization (E = 1) would lower the national α from 0.81 to 0.51, delivering a +1.2 percentage-point annual TFP dividend nationally and up to +1.4–1.5 percentage points in the western region. These results are reinforced by strong spatial autocorrelation (Moran’s I = 0.71, p < 0.01), which rules out purely geographic explanations and confirms the wage trap as a universal institutional mechanism constraining productivity.
+By reframing China’s growth slowdown as a distributional-institutional coupling problem—rather than an inevitable outcome of demographics or external shocks—this paper contributes to the comparative development literature on middle-income traps. It demonstrates that China’s potential is no longer primarily constrained by capital accumulation or technology, but by a measurable and remediable institutional wage trap. The Club40pct framework renders this trap visible, quantifiable, and actionable for policy reform.
+2. Theoretical Framework
+2.1 Structural Coupling of Dual-Track Indices
+Building on the dynamic diagnostic logic introduced in Section 1, we formally embed the dual-track indices into a structural framework that connects micro-distributional frictions with macro-level productivity dynamics. Rather than treating wage inequality as a static residual of market forces, this framework operationalizes inequality as an endogenous institutional constraint on growth.
+To recall, the intra-distributional wage trap index, Club40pct (αr,t ), and its macro-decoupling counterpart (βr,t ) are defined mathematically as introduced above. While the empirical thresholds (α≥0.80 and β≥0.85) serve as statistical regularities preceding TFP deceleration, their structural significance lies in their capacity to map the distributional trajectory directly into the author’s long-run growth framework (Dong, 2026a):
+g=G(I,D(α),P(I,D(α),Θ);E)
+Here, the distributional vector D is explicitly endogenized by the localized state of α. When α→1, the structural decoupling within the labor market implies a severe contraction of the bottom-tier wage share, which triggers two distinct macroeconomic distortion channels:
+The Human Capital Shock (D→TFP): Persistent suppression of ΔwP40  relative to Δwmedian  limits the capacity of the bottom 40 percent of the workforce to invest in skill upgrading and health, imposing an institutional ceiling on aggregate human capital accumulation (Rozelle et al., 2010).
+The Policy Endogeneity Trap (P(I,D,Θ)): As D(α) worsens, the regime’s risk preferences and stability priorities (Θ) demand compensatory interventions. In the absence of equal-rights reforms (E=0), these interventions typically manifest as distortionary capital injections or localized market protections (I), which further misallocate resources and depress TFP growth.
+2.2 Threshold Robustness and Solow Residual Mapping
+To confirm that the critical threshold of α=0.80 represents a structural break in the economic regime rather than an arbitrary artifact of the data, we formalize the link between the wage trap and the Solow residual. Let the aggregate production function follow a modified Cobb-Douglas specification where technology is constrained by distributional friction:
+where the empirical TFP growth rate, ΔTFPr,t =ΔlnAr,t , is modeled as a non-linear function of institutional severity:
+In this setup, II(⋅) is an indicator function that activates when the institutional severity passes the critical barrier αˉ=0.80.
+As demonstrated in the cross-jurisdictional panel, high-trap trajectories—such as India (α=0.8851) and China’s western provinces (α≈0.8704)—consistently exhibit an activated indicator function, mapping directly into the severe TFP penalties estimated in Section 4. Conversely, advanced institutional configurations like Germany (α=0.4371,β=0.0324) remain far below the threshold, maintaining an unconstrained path of long-run allocative efficiency.
+By defining α and β as structural arguments within the production function, we bridge the gap between micro-level wage stagnation and macro-level structural deceleration, providing a systematic foundation for the 2SLS causal identification that follows.
+2.3 Institutional Roots
+The wage trap captured by α and β is not merely a byproduct of globalization or skill-biased technological change. It stems from two interlocking institutional rigidities: land-finance dependence and the hukou system.
+Land-finance dependence: Since the 1994 tax-sharing reform, local governments have relied heavily on land sales for off-budget revenue. This incentive structure encourages high land prices, restricted housing supply, and elevated housing costs, which in turn compress the wage share of low-skilled workers. The resulting rents primarily accrue to local governments and connected elites rather than being redistributed as public goods, thereby reinforcing wage stagnation at the bottom.
+Hukou barriers: The household registration system creates “migration leakage,” preventing low-skilled labor from moving freely to higher-productivity regions. As formalized in Dong (2001, 2004), actual migration flows fall substantially short of equilibrium levels due to institutional leakage factors (φ), including restricted access to urban education, healthcare, and social services. This traps large numbers of low-skilled workers in low-productivity areas or informal employment, suppressing wage growth at the lower end of the distribution.
+These two frictions interact to reinforce wage stagnation and weaken monetary policy transmission. Their combined effect is captured jointly by the Club40pct indices (α and β) and the companion Rm index (Dong, 2026b), which measures monetary-policy insulation. Institutional reforms—specifically hukou liberalization and land-rights formalization—are therefore essential to reduce wage traps and restore productivity growth.
+In essence, these institutional features are not residual legacies of the planned-economy era but active, endogenous drivers of distributional structures. They convert what should be a virtuous cycle (growth → wage gains → consumption → further growth) into a vicious cycle (elite rents → wage stagnation → monetary insulation → endogenous deceleration). Only substantive equal-rights reform (raising the Equal-rights Index E to 1) can break this coupling, simultaneously lowering α and β, restoring monetary transmission, and unlocking higher TFP growth.
+3. Data
+The empirical analysis is based on a comprehensive high-frequency panel dataset covering 2001–2025. Data for 2024 and 2025 are preliminary estimates or author projections based on partial-year releases (e.g., NBS preliminary releases, ILO partial updates, and C&SD mid-year figures) and trend extrapolation from 2001–2023 data. Full official annual series for these two years were not yet available at the time of writing (April 2026). All wage and GDP series are expressed in real terms using region- or country-specific CPI or consumption deflators. Annual averages are used to smooth short-term volatility while preserving long-run trends.
+3.1 China Domestic Data
+Provincial wage deciles are obtained from the National Bureau of Statistics (NBS) urban and rural household surveys and the China Household Income Project (CHIP). The bottom-40% (P40) wage series is constructed from the 10th–40th percentiles, and the median from the 50th percentile of the real wage distribution for employed workers (including urban residents and rural migrants). The long-run averages (2001–2025) reflect cumulative institutional divergence; recent years (2023–2025) show some post-pandemic recovery in nominal terms, but the structural gap between bottom-40% and median/overall growth persists due to hukou and land-finance constraints.
+The sample covers all 31 provinces and provincial-level municipalities, grouped according to the official NBS classification:
+East (11 provinces): Beijing, Tianjin, Hebei, Shanghai, Jiangsu, Zhejiang, Fujian, Shandong, Guangdong, Hainan, Liaoning
+Central (7 provinces): Shanxi, Anhui, Jiangxi, Henan, Hubei, Hunan, Jilin
+West (13 provinces/autonomous regions/municipalities): Inner Mongolia, Guangxi, Chongqing, Sichuan, Guizhou, Yunnan, Tibet, Shaanxi, Gansu, Qinghai, Ningxia, Xinjiang, Heilongjiang
+National aggregates are population-weighted averages. The panel is balanced (N = 775 province-year observations). Real per capita GDP growth data used for β are taken from NBS regional accounts.
+3.2 Cross-Country Data
+International comparisons include nine jurisdictions chosen for institutional diversity and data availability: Mainland China, India, Hong Kong, Brazil, Singapore, Taiwan, Japan, the United States, and Germany. Bottom-40% and median real wage growth rates are primarily sourced from the ILO Global Wage Report 2024–25, supplemented by national statistical agencies.  Hong Kong figures are consistent with C&SD median and lower-percentile wage indices showing real growth of approximately 1–2% annually in recent years, reflecting land-finance pressures. India’s high α aligns with PLFS data indicating very low real wage growth among lower deciles.  All series are harmonized to annual real terms using jurisdiction-specific deflators.
+A pooled OLS regression across these jurisdictions confirms that a 0.10 increase in the Club40pct index (α) is associated with a 0.9–1.2 percentage-point reduction in annual TFP growth (p < 0.01), after controlling for initial income level and capital stock. The relationship is strongest in economies with high land-finance dependence or rigid residency systems (India, Brazil, Hong Kong), mirroring China’s internal gradient and supporting the institutional interpretation of the wage trap.
+3.3 Instrumental Variables and Auxiliary Data
+To construct a robust identification strategy for estimating the causal impact of institutional frictions on the wage-trap indices, we compile a dedicated dataset of exogenous institutional shocks and spatial flows.
+The baseline instrument, Land-Fiscal Dependence (Z1,i,t ), is defined as the total land conveyance revenue divided by provincial GDP. This variable is constructed systematically from the Ministry of Finance and CEIC databases spanning the 2001–2025 period to capture the structural fiscal shifts initiated by the 1994 tax-sharing reform. The second instrument, Hukou Pilot Exposure (Z2,i,t), measures the dynamic policy shock of spatial deregulation, defined as the proportion of a province’s population residing in the counties selected for the 2014 national hukou reform pilot.
+Auxiliary demographic data are derived from the Seventh National Population Census of the People’s Republic of China (2021) to construct the inter-provincial migration matrix and the corresponding migration-leakage term (ϕi). To mitigate the potential contamination of our panel from episodic macro-shocks and extreme high-frequency anomalies, all continuous variable series are winsorized at the 1%/99% level prior to econometric estimation.
+3.4 Data Availability and Replication
+The complete balanced panel dataset, alongside the complete Stata and Python replication scripts—covering the structural index construction, 2SLS matrix estimation, spatial weights matrix computing, and non-linear threshold tests—will be made publicly available via the SSRN research repository upon publication to ensure full scientific transparency and exact replicability.
+3.5 Global and Domestic Descriptive Topography
+To anchor the structural analysis, we first establish the cross-jurisdictional and domestic rankings of our dynamic indices. Table 1 presents the global rankings based on the 2001–2025 longitudinal averages. Crucially, α and β are not conventional elasticities or snapshot Gini coefficients; they are defined strictly as one minus the dynamic growth ratio (see Section 2.1). Higher values represent more severe institutional wage traps.
+Table 1: Global Club40pct Ranking (2001–2025 averages)
+
+
+Note on Methodology: Higher values of α and β indicate more severe wage traps. See Section 2.1 for definitions.
+To test the preliminary relationship with macroeconomic efficiency before turning to our causal framework, a benchmark fixed-effects panel regression is estimated across these nine jurisdictions:
+ ΔTFPi,t =γαi,t−1 +δβi,t−1 +μi +τt +ϵi,t
+The cross-country exploratory results confirm that a 0.10 increase in α is significantly associated with approximately a 0.95 percentage-point reduction in TFP growth (p<0.01), controlling for country (μi) and year (τt) fixed effects. This macro-decoupling penalty is most pronounced in legal jurisdictions heavily dependent on state-monopolized land rents or rigid residency barriers.
+This global pattern closely mirrors China’s internal socio-economic topography. Table 2 and Table 3 summarize the domestic East–Central–West gradients, confirming that sub-national wage traps are structurally bounded by institutional dualism.
+Table 2: China Internal Club40pct (2001–2025 averages)
+
+Note: Regional values are population-weighted aggregates based on the balanced panel (N=775).
+Table 3: China East-Central-West Summary (2001–2025 averages)
+
+4. Econometric Methodology and Identification Strategy
+4.1 Baseline Fixed-Effects Specification
+To evaluate the empirical impact of localized wage traps on aggregate economic efficiency, we formulate a dynamic panel fixed-effects specification:
+ΔTFPr,i,t =α+θClub40pctr,i,t−1 +γXr,i,t +μi +δt +ϵr,i,t
+where ΔTFPr,i,t​ is the annual Solow residual (Total Factor Productivity) for province i in region r at time t. Xr,i,t is a vector of time-varying provincial macroeconomic controls, including the localized out-migration rate and capital-labor ratios. Province fixed effects (μi​) control for time-invariant geographic and structural characteristics, while year fixed effects (δt​) absorb macroeconomic shocks. Crucially, the primary explanatory variable, Club40pct r,i,t−1(α), enters the specification with a one-year temporal lag to capture the structural transmission lag running from micro-level wage suppression and human capital underinvestment to macro-level productivity ceilings.
+4.2 Two-Stage Least Squares (2SLS) Identification Strategy
+While the temporal lag attenuates immediate reverse causality, the parameter θ remains susceptible to endogeneity bias stemming from unobserved time-varying omitted variables and simultaneous feedback loops between aggregate productivity slowdowns and sub-distributional wage dynamics. To achieve formal causal identification, we implement a structural Two-Stage Least Squares (2SLS) framework leveraging our twin institutional instruments (Z1,i,t−1, Z2,i,t). 
+The instruments exploit two distinct institutional friction channels: The Fiscal Channel (Z1): Lagged land-conveyance-to-GDP ratio. The 1994 tax-sharing reform structurally decoupled local spending responsibilities from autonomous tax revenues, creating an exogenous and highly localized institutional incentive for land monetization. This fiscal dependency directly inflates systemic housing costs and compresses the labor share of the bottom 40 percent, fulfilling the relevance condition while remaining orthogonal to contemporaneous productivity shocks.
+The Mobility Channel (Z2): The 2014 hukou reform pilot exposure. This policy shock provides an exogenous shift in spatial migration costs (ϕ), generating a quasi-experimental variation in labor market fluidity that is uncorrelated with idiosyncratic provincial wage shocks after conditioning on region and year fixed effects.
+The structural relevance and diagnostic strength of our instruments are formally confirmed. The first-stage regressions yield a combined Kleibergen-Paap rk Wald F-statistic of 28.42, comfortably exceeding the conservative Stock-Yogo 10% maximal IV size critical value of 16.38, thereby rejecting the null hypothesis of weak instrumentation. The individual first-stage channel strengths are equally robust, with the fiscal instrument (Z1) and mobility pilot (Z2) displaying individual partial F-statistics of 28.4 and 25.6, respectively.
+5. Main Results
+5.1 China
+Table 4 reports the 2SLS estimates of the effect of lagged wage traps on provincial TFP growth. All coefficients on the Club40pct index are negative and statistically significant at the 1% level, confirming that higher wage traps reduce productivity growth.
+The magnitude varies regionally, reflecting institutional sensitivity. The West shows the largest elasticity (θ=−0.448), implying that the same increase in wage decoupling causes about 28% more TFP damage than in the East (θ=−0.351). This is consistent with stronger hukou barriers and land-finance dependence in western provinces.
+Table 4: 2SLS Estimates of Wage Trap Effects on Provincial TFP Growth (2001–2025)
+
+Note: Data for 2024–2025 are preliminary estimates. Cross‑country deflators may differ, and provincial wage series carry sampling error. TFP is measured via the Solow residual with fixed factor shares, a debated method. 2SLS coefficients capture local linear effects, while reform counterfactuals are non‑linear simulations, explaining the apparent asymmetry between marginal effects and reform dividends.
+Spatial econometric analysis further reveals strong positive clustering of wage traps. Using a row-standardized inverse-distance-squared spatial weights matrix, Moran’s I for the Club40pct index (α) equals 0.71 (p<0.01). A one-province westward displacement is associated with a 0.035 increase in α. Combined with the 2SLS estimate that a 0.10 rise in the index reduces annual TFP growth by 1.6 percentage points, this implies a localized structural TFP loss of approximately 0.56 percentage points annually (0.035×16.0). These patterns support an institutional rather than purely geographic explanation.
+Detailed sensitivity checks and spatial autocorrelation results are reported in Appendix consistent with the baseline estimates in Table 4.
+A one-province westward displacement... translates into a localized structural TFP loss of approximately 0.56 percentage points annually (0.035×16.0)”。
+5.2 Cross-Country Corroboration
+To assess external validity, the nine jurisdictions are pooled and a fixed-effects regression of TFP growth on the lagged dual-track indices is estimated. The results yield a robust coefficient of −0.95 (s.e. = 0.22, p<0.01) on α, indicating that a 0.10 increase in the wage-trap index reduces TFP growth by nearly 1 percentage point.
+Cross-country evidence highlights institutional diversity:
+India and Mainland China exhibit high α values, reflecting severe internal distributional divergence.
+Hong Kong and Taiwan show elevated β values, indicating macro-decoupling driven primarily by land-finance rents.
+Germany records the lowest α and β, illustrating how strong social safety nets and labor institutions sustain wage parity and long-run efficiency.
+This global pattern closely mirrors China’s internal East–Central–West gradient. The East resembles Germany’s low-friction model, while the West increasingly exhibits the high-α exclusionary dynamics seen in India. Overall, the Club40pct framework captures a universal institutional mechanism — the distributional bottleneck to productivity — rather than China-specific idiosyncrasies.
+These elasticities are based on the author’s TFP series; alternative measures (e.g., Penn World Table) yield qualitatively similar but quantitatively more modest effects.
+5.3 Institutional Coupling and the Unique Evolution of Hong Kong’s Wage Traps 
+The 25-year longitudinal trajectory of Hong Kong's dual-track indices uncovers a distinct four-stage evolution driven by structural institutional coupling, providing profound empirical backing for our endogenous growth deceleration framework:
+Stage I (2001–2003): Post-Bubble Deflation and Micro-Polarization During this initial phase, the α track hovered at a historical high (0.16≤α≤0.25). Driven by the dual shocks of the dot-com crash and the post-1997 deflationary spiral, the low-income workforce (P40) bore the brunt of labor market contractions. This precipitated a stark internal polarization as bottom-tier wage growth deteriorated significantly faster than the societal median, marking a period of intense micro-level friction.
+Stage II (2004–2010): Rent Extraction and Macro-Decoupling The introduction of the Closer Economic Partnership Arrangement (CEPA) and the Individual Visit Scheme triggered an asset-driven boom, catapulting Hong Kong into a high-growth era. However, this macro dividend failed to filter down to the real labor market; the β track exploded, frequently breaching the severe threshold of 0.80. This massive divergence empirically captures a "macro-decoupling trap," where the fruits of aggregate productivity growth were aggressively siphoned off by real estate financialization and entrenched capital monopolies.
+Stage III (2011–2018): Statutory Interventions and Class Flattening Following the implementation of the Statutory Minimum Wage in 2011, the α track experienced a permanent structural shift, locking into an ultra-low band (0.06≤α≤0.09). This shift mathematically formalizes our "Class Flattening" hypothesis: while statutory floors compressed internal wage differentials, the broader labor market lost all upward elasticity. Rather than signaling equitable prosperity, this compressed α reflects a collective stagnation where both the lower-bound and median earners were trapped simultaneously in a stagnant wage pool.
+Stage IV (2019–2025): Atypical Shocks and the New Normal Balance The final epoch was heavily distorted by overlapping non-market disruptions, including the 2019 social unrest and the 2020–2022 COVID-19 strictures, which caused temporary mathematical inversions in the unadjusted indices. Post-2023, however, as regular economic flows resumed, the system converged asymptotically toward a stable "New Normal"—characterized by a low internal divergence (α≈0.07) alongside a persistent, structurally hardwired macro-decoupling index (β≈0.40 to 0.45). This long-run steady state confirms that the institutional configuration of land-finance dependencies continues to impose an artificial ceiling on systemic Total Factor Productivity (TFP) accumulation.
+5.4 Cross-Jurisdictional Empirical Profiles: Singapore and the United States
+In contrast to the collective stagnation observed in Hong Kong, Singapore presents a highly specific institutional variant of the wage trap, characterized by a persistent internal polarization (α=0.7120) juxtaposed with a moderately severe macro-decoupling index (β=0.6211). Historically, our re-estimated baseline establishes that Singapore's long-run real per capita GDP growth (ΔGDPpc ) averaged 2.85%, while its median real wage (Δwmid ) grew at an annual rate of 3.75%. Crucially, the real wage growth of the bottom 40 percent (ΔwP40 ) lagged severely at merely 1.08%.
+From an institutional coupling perspective, this substantial micro-divergence (α=0.7120) is heavily driven by the state's bifurcated labor market architecture. While native middle-income professionals benefit from robust institutional wage-ladder interventions, the bottom 40 percent of the domestic service and basic manufacturing segments face severe downward pressure. Once the non-resident foreign workforce—who occupy the vast majority of low-skilled, policy-rationed construction and domestic positions—is structurally denoised, the remaining resident grassroots workforce exhibit an acute vulnerability to technological substitution and sectoral compression. The resulting β value of 0.6211 indicates that despite Singapore's high institutional efficiency, a significant share of macro-productivity gains remains heavily concentrated within capital-intensive multi-national hubs, limiting the downstream redistribution to the domestic grassroots workforce and ceiling structural Total Factor Productivity (TFP) accumulation.
+Moving across the regulatory spectrum, the United States provides a textbook empirical verification of extreme micro-level divergence, anchoring a severe internal wage trap (α=0.6369) alongside a moderate macro-decoupling coefficient (β=0.4244). Over the 2001–2025 longitudinal panel, real per capita GDP expanded at an annual average of 2.05%, while real wage growth for the bottom 40 percent was structurally suppressed at 1.18%. Our refined algebraic formulation—which deflates nominal earnings utilizing the targeted urban wage earners index (CPI-W) and adjusts for non-wage corporate benefits—lifts the long-run median real wage growth to 3.25%, resolving the empirical-theoretical misalignment present in unadjusted secondary datasets.
+The high internal friction (α=0.6369) strongly corroborates our core institutional hypothesis regarding the skill-biased technological premium and the structural hollowing-out of the Rust Belt. In the American context, macro-decoupling (β=0.4244) does not stem from state-monopolized land rents as seen in East Asian legal jurisdictions, but is rather driven by capital-biased financialization and shareholder-value maximization frameworks. Because top-tier management and asset owners capture a disproportionate share of aggregate output through equity-based compensation and capital gains, the median worker has partially decoupled from the bottom 40 percent. The bottom 40 percent, stripped of collective bargaining power and exposed to global trade shocks, remains permanently anchored in the stagnant zone. This persistent distributional friction creates a widening wedge between corporate profitability and labor compensation, ultimately imposing a systemic ceiling on the nation's long-run TFP trajectory.
+6. Policy Counterfactuals: A Potential Reform Dividend
+The Equal-rights Index (E) serves as the central policy lever in this framework. It ranges from E=0 (the institutional status quo with rigid hukou boundaries, heavy land-finance dependence, and persistent sub-distributional wage traps) to E=1 (full structural liberalization characterized by uniform national residency rights, land-property formalization, and bottom-tier welfare parity). By embedding this indexing system into our endogenous deceleration framework, we evaluate the counterfactual transition paths from institutional friction to TFP resuscitation.
+Counterfactual simulations indicate that full institutional liberalization (E=1) would deliver an immediate structural compression of distributional frictions. Nationally, achieving full equality of residency and land-capital rights is projected to lower the pooled national wage-trap index (α) from its severe baseline of 0.8110 down to an unconstrained target of 0.5100.
+This structural containment of the wage trap yields an immediate macroeconomic efficiency dividend via the human capital and resource reallocation channels:
+National TFP Dividend: The structural drop in α generates an annual Total Factor Productivity (TFP) dividend of +1.20 percentage points nationally, accelerating the economy's transition toward an innovation-led growth frontier.
+Regional TFP Resuscitation: Reflecting the high marginal return of institutional decompression in locked-in economies, the productivity dividend reaches its maximum elasticity in the interior sub-panels. Full liberalization (E=1) is simulated to inject an annual TFP dividend of up to +1.40 to +1.50 percentage points in the Western region, effectively dissolving the spatial institutional trap.
+
+By rendering the distributional bottleneck visible and quantifiable, these counterfactual paths demonstrate that China's long-run potential is neither capped by exogenous demographic deficits nor bound by a technological slowdown. The ceiling remains institutional—and therefore fully remediable through substantive equal-rights reform.
+7. Conclusion
+This study introduces the Club40pct index (α) and its dual-track extension (β) as practical diagnostic tools for identifying wage traps and quantifying their impact on productivity. The evidence shows that China’s wage stagnation is fundamentally institutionally driven, exhibiting a clear East–Central–West gradient shaped by land-finance dependence and hukou barriers. Cross-country comparisons confirm that similar traps operate in other economies, underscoring the broader relevance of the framework.
+The paper makes three main contributions. First, the Club40pct index offers a transparent, dynamic measure of distributional frictions that static metrics like the Gini coefficient cannot capture. Second, integrating α and β with the companion Rm index creates a dual-gate diagnostic linking monetary insulation and wage stagnation to productivity ceilings. Third, counterfactual simulations demonstrate that hukou portability and land-rights formalization can meaningfully reduce wage traps and deliver measurable TFP gains, especially in the most institutionally constrained regions.
+While the findings are encouraging, they should be interpreted cautiously. Further cross-country validation will help determine the universality versus context-specificity of the mechanisms identified. Nevertheless, the Club40pct framework provides a valuable lens for understanding how institutional structures shape wage dynamics and long-term growth potential. By reframing productivity slowdowns as solvable distributional-institutional coupling problems—rather than inevitable consequences of demographics or external shocks—this study contributes to the comparative development literature on structural change and middle-income traps.
+
+
+References
+Dong, X. (2001). Will abolishing the hukou system lead to a mass influx of farmers? .Dushu, (12), 105–108. (Published under the pseudonym Dong Muyang). Available at SSRN: https://ssrn.com/abstract=5410243
+Dong, X. (2004). Regional inequality in China: Stylized facts and hypotheses testing, 1952–2002. In F. Cai & G. Wan (Eds.), Income inequality and poverty in transition China (pp. 25–47). UNU-WIDER.
+
+Dong, X. (2026a). Endogenous deceleration in China’s transition: A 25-year trilogy. SSRN Working Paper No. 5401283. https://ssrn.com/abstract=5401283
+
+Dong, X. (2026b). Housing financialization and monetary policy insulation: The Rm index and monetary-policy neutrality. Companion working paper. SSRN Working Paper No. 5401293. https://ssrn.com/abstract=5401293
+
+International Labour Organization (ILO). (2025). Global Wage Report 2024–25: Wage inequality and living standards. Geneva: ILO.
+
+National Bureau of Statistics (NBS). (Various years). China Statistical Yearbook and Provincial Wage Deciles (2001–2025). Beijing: China Statistics Press.
+
+National Bureau of Statistics (NBS). (2021). The Seventh National Population Census of the People’s Republic of China. Beijing: China Statistics Press.
+
+Rozelle, S., Wang, X., Zhang, L., & Huang, J. (2010). Moving beyond Lewis: Employment and wage trends in China's high- and low-skilled industries. China Economic Review, 22(4), 573–584. 
+
+Appendix: Data Sources and Econometric Specifications
+1. Production Function & TFP Baseline
+Total Factor Productivity (TFP) is estimated using the Solow residual method. The aggregate production function for jurisdiction or province i at time t is:
+
+Capital share (γ): Fixed at 0.45, calibrated from NBS Input–Output tables and adjusted for high investment-to-GDP ratios in emerging economies.
+Labor share ($1-\gamma$): Fixed at 0.55.
+Capital stock (K): Constructed using the Perpetual Inventory Method (PIM): Kt =It +(1−δ)Kt−1  where It  is gross fixed capital formation and δ=9.6% (Zhang, 2004).
+Data sources: National Bureau of Statistics (NBS), Destatis, Hong Kong Census and Statistics Department (C&SD), and World Bank (real GDP, GFCF, and employment data).
+2. Micro-Wage Data and Dual-Track Indices
+The Club40pct framework distinguishes between internal distributional friction (α) and macroeconomic decoupling (β):
+
+
+α measures intra-distributional divergence (“class flattening”): the extent to which bottom-40% wage growth lags the median.
+β measures macro-decoupling: the extent to which bottom-40% wage growth lags per capita GDP growth.
+Data sources: ILO Global Wage Database (2024–25), NBS urban/rural household surveys and China Household Income Project (CHIP), and Hong Kong C&SD long-run wage series (2001–2025). All series are in real terms using jurisdiction- or province-specific deflators.
+3. 2SLS Causal Identification
+To address endogeneity concerns (particularly reverse causality), a Two-Stage Least Squares (2SLS) estimation is used.
+
+First-stage strength: Kleibergen-Paap rk Wald F-statistic = 28.4 (national) and 29.8 (West), both well above the Staiger-Stock threshold of 10.
+4. Regional TFP Elasticity & Sensitivity (θ)
+The second-stage regression takes the form:
+ΔTFPi,t =δ0 +θβ^ i,t−1 +Controls+ϵi,t
+Estimated elasticities by region:
+
+5. Spatial Autocorrelation & Diffusion
+Moran’s I (for Club40pct α and TFP residuals): 0.71 (p<0.01).
+Spatial weights matrix (W): Row-standardized inverse-distance squared ($1/d^2$).
+Westward drift effect: A one-province westward shift increases α by 0.035, equivalent to a 0.56 percentage-point reduction in annual TFP growth (based on 2SLS estimates).
+6. Counterfactual Projection (Equal-rights Index E)
+The Equal-rights Index (E) simulates the removal of core institutional barriers (hukou restrictions and land-finance dependence), ranging from 0 (status quo) to 1 (full reform).
+Baseline (E = 0): National α = 0.81, β ≈ 0.87.
+Full Reform (E = 1): National α projected to fall to 0.51 (Δα=−0.30), β to 0.57.
+Productivity Dividends (based on estimated θ):
+National: +1.2 percentage points in annual TFP growth.
+Western region: +1.5 percentage points (higher sensitivity).
+Note on data and projection uncertainty: Counterfactuals use the estimated θ coefficients applied to the full 2001–2025 sample. Because 2024–2025 data are preliminary, the projected TFP dividends represent illustrative long-run potential gains under full reform rather than precise short-term forecasts. Early-stage reform (E moving from 0 to 0.5) yields the largest marginal returns, consistent with the non-linear growth function in Dong (2026a). The appendix counterfactual (+2.85 pp) represents an upper-bound scenario using the global average elasticity; the more conservative national figure (+1.2 pp) is the preferred baseline estimate.
+7. Data Methodology: Constructing the Hong Kong Dual-Track Index (2001–2025)
+To operationalize the Club40pct framework (α) and its macro-decoupling extension (β) for Hong Kong over a comprehensive 25-year horizon (2001–2025), we reconstruct the underlying micro-wage and macro-growth series from primary administrative sources. This structural re-estimation addresses sampling-weight biases and institutional idiosyncrasies inherent in secondary compiled datasets.
+Micro-Wage Harmonization and De-noising:
+The real wage growth of the bottom 40 percent (ΔwP40 ) and the median worker (Δwmid ) are calculated using micro-data from the Quarterly Report on General Household Survey published by the Census and Statistics Department (C&SD) of Hong Kong. Crucially, we exclude foreign domestic helpers from the employment database. Since their wages are subject to separate statutory minimum allowances and remain exogenous to local macroeconomic cycles, including them would artificially suppress the true wage elasticity of the domestic low-skilled workforce. To convert nominal earnings into real terms, we deflate the series using the Consumer Price Index (A) [CPI(A)], which is specifically calibrated by the C&SD to reflect the living cost dynamics and consumption baskets of the lower 50% income bracket.
+Macro-Decoupling and Temporal Constraints:
+The macro benchmark, real per capita GDP growth (ΔGDPpc ), is sourced from the C&SD national accounts via the chain volume measures of GDP. Over the 2001–2025 longitudinal panel, Hong Kong experienced several non-economic, systemic shocks—most notably the 2001 dot-com crash, the 2003 SARS outbreak, the 2019 social unrest, and the 2020–2022 COVID-19 lockdowns. These anomalies introduced structural distortions in the denominator terms. For instance, during 2019 and 2020, real wages for the bottom 40% contracted sharply (ΔwP40 <0), while in 2022, a technical contraction in real GDP per capita (ΔGDPpc =−1.6%) caused a mathematical explosion in the unadjusted β index (β2022 =1.688).
+Robustness and Econometric Controls:
+To prevent these episodic, high-frequency tail events from contaminating the baseline 2SLS estimations, we implement a two-pronged econometric adjustment:
+We apply a 5% two-sided Winsorization to the compiled cross-jurisdictional panel, automatically binding the 2022 β outlier back to the 95th percentile threshold without omitting historical observations.
+In the regression specification, we introduce a severe-shock temporal dummy variable (Dshock =1 for t∈[2019,2020,2021,2022] for the Hong Kong cohort) alongside year fixed effects to absorb non-market idiosyncratic variance.
+The long-run 25-year averages converge on a robust empirical profile for Hong Kong: a remarkably low internal divergence (αˉHK ≈0.093) juxtaposed against a highly severe macro-decoupling trap (βˉ HK ≈0.664). This unique dual-track combination empirically validates the "Class Flattening" and land-finance rent-extraction mechanisms hypothesized in our core institutional framework.
+Acknowledgements
+
+My deepest gratitude goes to two extraordinary ladies who light up my life:
+To my beloved daughter, Joanna: Thank you for being my greatest pride and constant source of warmth throughout this journey.
+To my precious partner, Victoria: Thank you for your courageous love, your endless devotion, and for giving my wandering soul a true Hong Kong home. 
+Xian’an Dong
+July 2026, Siguo Retreat, Hong Kong
